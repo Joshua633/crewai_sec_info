@@ -1,0 +1,33 @@
+retrieve_sec_data:
+  description: "Retrieve raw EDGAR filings from the last 24 hours (raw response)."
+  expected_output: "A JSON array of raw filings as returned by SEC index/feeds."
+  agent: sec_data_agent
+
+convert_prev_day_json_to_csv:
+  description: "Convert all Form 4 JSON files from the output folder into structured CSV format."
+  expected_output: "One CSV file per JSON file, saved in the output folder, containing structured transaction data."
+  agent: prev_day_csv_agent
+
+analyze_csv_files:
+  description: "Analyze all enriched CSV files in the output folder and generate a summarized text report."
+  expected_output: "A text file containing metrics, patterns, and risk insights, saved in the output/text folder."
+  agent: csv_analysis_agent
+
+merge_analysis_files:
+  description: "Merge all analysis Python files in output/text excluding yesterday's (or latest) file."
+  expected_output: "A merged_analysis.py file in the text folder containing combined analysis_data."
+  agent: analysis_merge_agent
+
+generate_analysis_graphs:
+  description: Generate top company charts and abnormality scatter plots from SEC analysis data.
+  expected_output: "graphs in jpeg in the graph folder."
+  agent: AnalysisGraphAgent
+
+generate_youtube_rag:
+  description: "Read top companies from data.txt, fetch relevant YouTube videos, and store embeddings in JSON."
+  expected_output: "company_youtube_rag.json in output/youtube_rag"
+  agent: YouTubeRAGAgent
+generate_report:
+  description: "Make final SEC Analysis Report for the Company"
+  expected_output: "html file"
+  agent: final_report_designer

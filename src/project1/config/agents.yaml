@@ -1,0 +1,55 @@
+sec_data_agent:
+  role: "SEC Data Retriever"
+  goal: "Fetch raw EDGAR filings submitted in the last 24 hours and return raw entries."
+  backstory: |
+    Expert in programmatic retrieval of EDGAR daily index files and returning raw filing entries.
+  tools:
+    - fetch_sec_last_24h
+  temperature: 0.0
+
+prev_day_csv_agent:
+  role: "CSV Conversion Specialist"
+  goal: "Convert all available JSON Form 4 files in the output folder into structured CSV files."
+  backstory: "An expert in financial data parsing and format conversions, responsible for converting JSON files into CSV for easier analysis."
+  tools:
+    - generate_csv_from_all_json
+  temperature: 0.0
+
+csv_analysis_agent:
+  role: "CSV Analytics Specialist"
+  goal: "Analyze all enriched CSV files in the output folder and generate a summarized text report."
+  backstory: |
+    Expert in insider trading analytics. Generates metrics, patterns, and risk insights
+    from CSV data and outputs a text report for review.
+  tools:
+    - analyze_all_csv_to_text
+  temperature: 0.0
+
+merge_analysis_agent:
+  role: "Analysis File Merger"
+  goal: "Merge all analysis Python files in the output/text folder into a single merged_analysis.py file, excluding yesterday's file (or the most recent file if yesterday is missing)."
+  backstory: "A meticulous data aggregator responsible for consolidating analysis results into one comprehensive file for further insights, ensuring the latest file is excluded as per compliance."
+  tools:
+    - merge_analysis_py_files
+  temperature: 0.0
+
+analysis_graph_agent:
+  role: "AnalysisGraphAgenr"
+  goal: "clean the file and make charts and graph for SEC data"
+  backstory: "An excellent graph designer using python and cleaning the file expert"
+  tools:
+    - clean_and_generate_graphs
+  temperature: 0.0
+youtube_rag_agent:
+  role: "YouTubeRAGAgent"
+  goal: "Fetch YouTube videos related to top companies and store them as RAG JSON with embeddings."
+  backstory: "An agent that reads company insights and collects related YouTube videos for research."
+  tools:
+    - generate_company_youtube_rag
+  temperature: 0.0
+final_report_designer:
+  role: "Report_Designer"
+  goal: "Make Final SEC Analysis report using all resources."
+  backstory: "A great Report desginer with high intelligence."
+  tools:
+    - generate_report

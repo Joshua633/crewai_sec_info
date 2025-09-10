@@ -1,0 +1,6358 @@
+[
+  {
+    "cik": "1001250",
+    "company": "ESTEE LAUDER COMPANIES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1001250/0001728090-25-000006.txt"
+  },
+  {
+    "cik": "1006045",
+    "company": "IRIDEX CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1006045/0000950170-25-112112.txt"
+  },
+  {
+    "cik": "1007587",
+    "company": "KVH INDUSTRIES INC \\DE\\",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1007587/0001062993-25-015042.txt"
+  },
+  {
+    "cik": "1008343",
+    "company": "PATENT ROBERT C",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1008343/0001415889-25-023229.txt"
+  },
+  {
+    "cik": "101199",
+    "company": "UNITED FIRE GROUP INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/101199/0001450669-25-000003.txt"
+  },
+  {
+    "cik": "1012998",
+    "company": "ZOLEY GEORGE C",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1012998/0000950170-25-111955.txt"
+  },
+  {
+    "cik": "1013488",
+    "company": "BJs RESTAURANTS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1013488/0001334936-25-000008.txt"
+  },
+  {
+    "cik": "101829",
+    "company": "RTX Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/101829/0001225208-25-007541.txt"
+  },
+  {
+    "cik": "1020325",
+    "company": "BRADY ROBERT T",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1020325/0001628280-25-041276.txt"
+  },
+  {
+    "cik": "102037",
+    "company": "UNIVERSAL CORP /VA/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/102037/0001062993-25-015053.txt"
+  },
+  {
+    "cik": "102212",
+    "company": "UNIVEST FINANCIAL Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/102212/0001254295-25-000008.txt"
+  },
+  {
+    "cik": "1023582",
+    "company": "OBRIEN JAMES J /KY",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1023582/0001023582-25-000004.txt"
+  },
+  {
+    "cik": "1024305",
+    "company": "COTY INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1024305/0001024305-25-000037.txt"
+  },
+  {
+    "cik": "1025978",
+    "company": "RESSLER ANTONY P",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1025978/0001025978-25-000009.txt"
+  },
+  {
+    "cik": "1026655",
+    "company": "CORE MOLDING TECHNOLOGIES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1026655/0002072167-25-000012.txt"
+  },
+  {
+    "cik": "1031235",
+    "company": "Global Self Storage, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1031235/0001031235-25-000022.txt"
+  },
+  {
+    "cik": "1034054",
+    "company": "SBA COMMUNICATIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1034054/0001415889-25-023256.txt"
+  },
+  {
+    "cik": "1035983",
+    "company": "COMFORT SYSTEMS USA INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1035983/0001415889-25-023208.txt"
+  },
+  {
+    "cik": "1037038",
+    "company": "RALPH LAUREN CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1037038/0000950142-25-002309.txt"
+  },
+  {
+    "cik": "1039065",
+    "company": "OSI SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1039065/0001415889-25-023259.txt"
+  },
+  {
+    "cik": "1039065",
+    "company": "OSI SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1039065/0001415889-25-023260.txt"
+  },
+  {
+    "cik": "1039065",
+    "company": "OSI SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1039065/0001415889-25-023261.txt"
+  },
+  {
+    "cik": "1039065",
+    "company": "OSI SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1039065/0001415889-25-023262.txt"
+  },
+  {
+    "cik": "1039065",
+    "company": "OSI SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1039065/0001415889-25-023263.txt"
+  },
+  {
+    "cik": "1039065",
+    "company": "OSI SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1039065/0001415889-25-023264.txt"
+  },
+  {
+    "cik": "1039065",
+    "company": "OSI SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1039065/0001415889-25-023265.txt"
+  },
+  {
+    "cik": "1041657",
+    "company": "URBAN ONE, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1041657/0001208931-25-000008.txt"
+  },
+  {
+    "cik": "1044005",
+    "company": "MICHAS ALEXIS P",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1044005/0001193125-25-191227.txt"
+  },
+  {
+    "cik": "1047058",
+    "company": "CHOPRA DEEPAK",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1047058/0001415889-25-023260.txt"
+  },
+  {
+    "cik": "1047059",
+    "company": "MEHRA AJAY",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1047059/0001415889-25-023259.txt"
+  },
+  {
+    "cik": "1050446",
+    "company": "Strategy Inc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1050446/0000950170-25-111976.txt"
+  },
+  {
+    "cik": "1056288",
+    "company": "FEDERATED HERMES, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1056288/0000950170-25-112004.txt"
+  },
+  {
+    "cik": "1056823",
+    "company": "HORIZON KINETICS ASSET MANAGEMENT LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1056823/0001437749-25-027908.txt"
+  },
+  {
+    "cik": "105744",
+    "company": "New Concept Energy, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/105744/0001273348-25-000009.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000287.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000289.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000293.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000295.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000297.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000299.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000301.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000303.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000305.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000307.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000309.txt"
+  },
+  {
+    "cik": "1058290",
+    "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1058290/0001058290-25-000312.txt"
+  },
+  {
+    "cik": "106040",
+    "company": "WESTERN DIGITAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/106040/0001266824-25-000174.txt"
+  },
+  {
+    "cik": "106040",
+    "company": "WESTERN DIGITAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/106040/0001266824-25-000175.txt"
+  },
+  {
+    "cik": "106040",
+    "company": "WESTERN DIGITAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/106040/0001266824-25-000176.txt"
+  },
+  {
+    "cik": "106040",
+    "company": "WESTERN DIGITAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/106040/0001266824-25-000177.txt"
+  },
+  {
+    "cik": "106040",
+    "company": "WESTERN DIGITAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/106040/0001266824-25-000178.txt"
+  },
+  {
+    "cik": "106040",
+    "company": "WESTERN DIGITAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/106040/0001266824-25-000179.txt"
+  },
+  {
+    "cik": "106040",
+    "company": "WESTERN DIGITAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/106040/0001266824-25-000180.txt"
+  },
+  {
+    "cik": "1061274",
+    "company": "FRISBY JEFFRY D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1061274/0001628280-25-041280.txt"
+  },
+  {
+    "cik": "1061438",
+    "company": "DONAHUE THOMAS R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1061438/0000950170-25-112004.txt"
+  },
+  {
+    "cik": "1066764",
+    "company": "Bimergen Energy Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1066764/0001641172-25-025846.txt"
+  },
+  {
+    "cik": "1066764",
+    "company": "Bimergen Energy Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1066764/0001641172-25-025847.txt"
+  },
+  {
+    "cik": "1066764",
+    "company": "Bimergen Energy Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1066764/0001641172-25-025848.txt"
+  },
+  {
+    "cik": "1066764",
+    "company": "Bimergen Energy Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1066764/0001641172-25-025849.txt"
+  },
+  {
+    "cik": "1066764",
+    "company": "Bimergen Energy Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1066764/0001641172-25-025850.txt"
+  },
+  {
+    "cik": "1066764",
+    "company": "Bimergen Energy Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1066764/0001641172-25-025851.txt"
+  },
+  {
+    "cik": "1068851",
+    "company": "PROSPERITY BANCSHARES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1068851/0001136856-25-000006.txt"
+  },
+  {
+    "cik": "1069157",
+    "company": "EAST WEST BANCORP INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1069157/0001069157-25-000100.txt"
+  },
+  {
+    "cik": "1069157",
+    "company": "EAST WEST BANCORP INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1069157/0001069157-25-000102.txt"
+  },
+  {
+    "cik": "1072918",
+    "company": "BREWER OLIVER G III",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1072918/0000837465-25-000080.txt"
+  },
+  {
+    "cik": "1078075",
+    "company": "NETSCOUT SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1078075/0001415889-25-023248.txt"
+  },
+  {
+    "cik": "1099636",
+    "company": "MAFFEI GREGORY B",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1099636/0001225208-25-007533.txt"
+  },
+  {
+    "cik": "1100555",
+    "company": "PASCAL ANDREW S",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1100555/0001100555-25-000011.txt"
+  },
+  {
+    "cik": "110471",
+    "company": "WOLVERINE WORLD WIDE INC /DE/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/110471/0000110471-25-000138.txt"
+  },
+  {
+    "cik": "110471",
+    "company": "WOLVERINE WORLD WIDE INC /DE/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/110471/0000110471-25-000139.txt"
+  },
+  {
+    "cik": "1108524",
+    "company": "Salesforce, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1108524/0001108524-25-000077.txt"
+  },
+  {
+    "cik": "1111928",
+    "company": "IPG PHOTONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1111928/0001568884-25-000004.txt"
+  },
+  {
+    "cik": "1116942",
+    "company": "TTM TECHNOLOGIES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1116942/0000950170-25-111965.txt"
+  },
+  {
+    "cik": "1116942",
+    "company": "TTM TECHNOLOGIES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1116942/0000950170-25-111969.txt"
+  },
+  {
+    "cik": "1124462",
+    "company": "KAUFFMAN ROBERT I",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1124462/0001124462-25-000013.txt"
+  },
+  {
+    "cik": "1136856",
+    "company": "HOLMES NED S",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1136856/0001136856-25-000006.txt"
+  },
+  {
+    "cik": "1137091",
+    "company": "POWER SOLUTIONS INTERNATIONAL, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1137091/0001213900-25-081721.txt"
+  },
+  {
+    "cik": "1140170",
+    "company": "AXMACHER THOMAS",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1140170/0001628280-25-041320.txt"
+  },
+  {
+    "cik": "1142524",
+    "company": "HARTENSTEIN EDDY W",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1142524/0001225208-25-007520.txt"
+  },
+  {
+    "cik": "1142662",
+    "company": "SIEGERT PAUL ERIC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1142662/0001142662-25-000005.txt"
+  },
+  {
+    "cik": "1142872",
+    "company": "LIBERTY MUTUAL HOLDING CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1142872/0000950170-25-111832.txt"
+  },
+  {
+    "cik": "1157251",
+    "company": "STEPHENSON ROBERT O",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1157251/0001415889-25-023214.txt"
+  },
+  {
+    "cik": "1157292",
+    "company": "WALKER ROBERT W",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1157292/0001437749-25-027939.txt"
+  },
+  {
+    "cik": "1160672",
+    "company": "LAUDERBACK BRENDA J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1160672/0000110471-25-000138.txt"
+  },
+  {
+    "cik": "1162896",
+    "company": "Prairie Operating Co.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1162896/0001140361-25-033186.txt"
+  },
+  {
+    "cik": "1174850",
+    "company": "NICOLET BANKSHARES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1174850/0001174850-25-000045.txt"
+  },
+  {
+    "cik": "1176948",
+    "company": "Ares Management Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1176948/0001025978-25-000009.txt"
+  },
+  {
+    "cik": "1180171",
+    "company": "HAGEDORN JAMES",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1180171/0001443984-25-000245.txt"
+  },
+  {
+    "cik": "1182130",
+    "company": "BARRY THOMAS D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1182130/0001225208-25-007531.txt"
+  },
+  {
+    "cik": "1183231",
+    "company": "FRANKOLA JIM",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1183231/0000950142-25-002312.txt"
+  },
+  {
+    "cik": "1183636",
+    "company": "BINNIE WILLIAM H",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1183636/0000950170-25-112034.txt"
+  },
+  {
+    "cik": "1186498",
+    "company": "DAVIS ERIKA T",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1186498/0000950170-25-112044.txt"
+  },
+  {
+    "cik": "1189196",
+    "company": "TEUBER WILLIAM J JR",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1189196/0000950142-25-002313.txt"
+  },
+  {
+    "cik": "1194455",
+    "company": "WIJNBERG SANDRA S",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1194455/0001058290-25-000303.txt"
+  },
+  {
+    "cik": "1195340",
+    "company": "EDRICK ALAN I",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1195340/0001415889-25-023261.txt"
+  },
+  {
+    "cik": "1195724",
+    "company": "CALDERA LOUIS E",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1195724/0001195724-25-000008.txt"
+  },
+  {
+    "cik": "1196460",
+    "company": "HUTTON GEORGE THOMPSON",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1196460/0001818874-25-000190.txt"
+  },
+  {
+    "cik": "1197815",
+    "company": "ORBAN PAUL W",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1197815/0001415889-25-023244.txt"
+  },
+  {
+    "cik": "1197916",
+    "company": "KELLOGG W K FOUNDATION",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1197916/0000950170-25-112084.txt"
+  },
+  {
+    "cik": "1197921",
+    "company": "KELLOGG W K FOUNDATION TRUST",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1197921/0000950170-25-112084.txt"
+  },
+  {
+    "cik": "1201028",
+    "company": "Crate Darrell W",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1201028/0000950170-25-112037.txt"
+  },
+  {
+    "cik": "1201872",
+    "company": "ROCHE VINCENT",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1201872/0001201872-25-000005.txt"
+  },
+  {
+    "cik": "1205068",
+    "company": "BULLS HERMAN E",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1205068/0001415889-25-023208.txt"
+  },
+  {
+    "cik": "1207097",
+    "company": "STAHL MURRAY",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1207097/0001437749-25-027912.txt"
+  },
+  {
+    "cik": "1207097",
+    "company": "STAHL MURRAY",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1207097/0001437749-25-027924.txt"
+  },
+  {
+    "cik": "1208931",
+    "company": "MCNEILL BRIAN W",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1208931/0001208931-25-000008.txt"
+  },
+  {
+    "cik": "1209494",
+    "company": "VELLI JOSEPH M",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1209494/0001058290-25-000309.txt"
+  },
+  {
+    "cik": "1217815",
+    "company": "DAVIS TRENT D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1217815/0001641172-25-025865.txt"
+  },
+  {
+    "cik": "1221830",
+    "company": "BRILON ROBERT J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1221830/0001641172-25-025846.txt"
+  },
+  {
+    "cik": "1223489",
+    "company": "ZELNICK STRAUSS",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1223489/0001127602-25-021015.txt"
+  },
+  {
+    "cik": "1230066",
+    "company": "ROHLEDER STEPHEN J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1230066/0001058290-25-000301.txt"
+  },
+  {
+    "cik": "1237904",
+    "company": "HEFFES BRETT D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1237904/0001415889-25-023218.txt"
+  },
+  {
+    "cik": "1241852",
+    "company": "BAER RICHARD N",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1241852/0001225208-25-007517.txt"
+  },
+  {
+    "cik": "1243393",
+    "company": "LEONARD THOMAS C",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1243393/0001243393-25-000003.txt"
+  },
+  {
+    "cik": "1243982",
+    "company": "BEGEMANN BRETT D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1243982/0001243982-25-000007.txt"
+  },
+  {
+    "cik": "1247553",
+    "company": "POTTER VAN H",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1247553/0001641172-25-025849.txt"
+  },
+  {
+    "cik": "1251981",
+    "company": "JOHNSON WARREN C",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1251981/0001628280-25-041275.txt"
+  },
+  {
+    "cik": "1252016",
+    "company": "WENTWORTH TIMOTHY C",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1252016/0000950170-25-111920.txt"
+  },
+  {
+    "cik": "1252865",
+    "company": "POMINSKI LISA",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1252865/0002071271-25-000005.txt"
+  },
+  {
+    "cik": "1253093",
+    "company": "LANGER JACK",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1253093/0001415889-25-023256.txt"
+  },
+  {
+    "cik": "1253820",
+    "company": "Kim Paul",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1253820/0001253820-25-000006.txt"
+  },
+  {
+    "cik": "1254295",
+    "company": "PETRO THOMAS M",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1254295/0001254295-25-000008.txt"
+  },
+  {
+    "cik": "1257809",
+    "company": "MCCORMICK FRANK",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1257809/0000950170-25-112016.txt"
+  },
+  {
+    "cik": "1263473",
+    "company": "STEELE ROBERT A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1263473/0001641172-25-025762.txt"
+  },
+  {
+    "cik": "1264169",
+    "company": "MORAN MARK J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1264169/0001628280-25-041277.txt"
+  },
+  {
+    "cik": "1267710",
+    "company": "REALTY ADVISORS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1267710/0001273348-25-000009.txt"
+  },
+  {
+    "cik": "1277624",
+    "company": "LAZAR JACK R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1277624/0001736297-25-000122.txt"
+  },
+  {
+    "cik": "1278669",
+    "company": "ENGEL JOHN",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1278669/0000950170-25-112019.txt"
+  },
+  {
+    "cik": "1279202",
+    "company": "TRABER MARTIN A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1279202/0000897069-25-001399.txt"
+  },
+  {
+    "cik": "1280452",
+    "company": "MONOLITHIC POWER SYSTEMS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1280452/0001214659-25-012975.txt"
+  },
+  {
+    "cik": "1281761",
+    "company": "REGIONS FINANCIAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1281761/0001225208-25-007539.txt"
+  },
+  {
+    "cik": "1283699",
+    "company": "T-Mobile US, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1283699/0001140361-25-033206.txt"
+  },
+  {
+    "cik": "1286090",
+    "company": "SZE VICTOR S",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1286090/0001415889-25-023262.txt"
+  },
+  {
+    "cik": "1289201",
+    "company": "Greenstein Scott Andrew",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1289201/0001225208-25-007519.txt"
+  },
+  {
+    "cik": "1290422",
+    "company": "Haning G Courtney",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1290422/0001225208-25-007542.txt"
+  },
+  {
+    "cik": "1292636",
+    "company": "Tierney David S",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1292636/0001161697-25-000302.txt"
+  },
+  {
+    "cik": "1294693",
+    "company": "Benioff Marc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1294693/0001108524-25-000077.txt"
+  },
+  {
+    "cik": "1302110",
+    "company": "Hsieh Ming",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1302110/0001302110-25-000006.txt"
+  },
+  {
+    "cik": "1302215",
+    "company": "HOULIHAN LOKEY, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1302215/0001142662-25-000005.txt"
+  },
+  {
+    "cik": "1302279",
+    "company": "Fine Rebecca",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1302279/0000837465-25-000084.txt"
+  },
+  {
+    "cik": "1305554",
+    "company": "Shunk Laura F",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1305554/0001415889-25-023199.txt"
+  },
+  {
+    "cik": "1310272",
+    "company": "WRIGHT JAY O",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1310272/0001310272-25-000015.txt"
+  },
+  {
+    "cik": "1312340",
+    "company": "Singleton James Louis",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1312340/0000950170-25-111994.txt"
+  },
+  {
+    "cik": "1315224",
+    "company": "Fisher David",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1315224/0000950170-25-111975.txt"
+  },
+  {
+    "cik": "1315289",
+    "company": "Bannerman Montgomery L",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1315289/0001641172-25-025847.txt"
+  },
+  {
+    "cik": "1317578",
+    "company": "OHara Ellen O",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1317578/0001437749-25-027945.txt"
+  },
+  {
+    "cik": "1318285",
+    "company": "Zaslav David",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1318285/0001225208-25-007529.txt"
+  },
+  {
+    "cik": "1318605",
+    "company": "Tesla, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1318605/0001104659-25-084935.txt"
+  },
+  {
+    "cik": "1323468",
+    "company": "GLOBAL PARTNERS LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1323468/0001062993-25-015048.txt"
+  },
+  {
+    "cik": "1324424",
+    "company": "Expedia Group, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1324424/0001225208-25-007530.txt"
+  },
+  {
+    "cik": "1326200",
+    "company": "GENCO SHIPPING & TRADING LTD",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1326200/0001140361-25-033225.txt"
+  },
+  {
+    "cik": "1326487",
+    "company": "Elefant Dov",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1326487/0001140361-25-033200.txt"
+  },
+  {
+    "cik": "1326801",
+    "company": "Meta Platforms, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1326801/0000950103-25-010933.txt"
+  },
+  {
+    "cik": "1326801",
+    "company": "Meta Platforms, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1326801/0000950103-25-010935.txt"
+  },
+  {
+    "cik": "1333570",
+    "company": "Shootman Alex",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1333570/0001333570-25-000005.txt"
+  },
+  {
+    "cik": "1334936",
+    "company": "Richmond C Bradford",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1334936/0001334936-25-000008.txt"
+  },
+  {
+    "cik": "1337041",
+    "company": "Rapino Michael",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1337041/0001225208-25-007524.txt"
+  },
+  {
+    "cik": "1337084",
+    "company": "Keane Robert S",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1337084/0001628280-25-041278.txt"
+  },
+  {
+    "cik": "1339005",
+    "company": "FEMASYS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1339005/0001140361-25-033197.txt"
+  },
+  {
+    "cik": "1339005",
+    "company": "FEMASYS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1339005/0001140361-25-033200.txt"
+  },
+  {
+    "cik": "1339396",
+    "company": "Global GP LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1339396/0001062993-25-015048.txt"
+  },
+  {
+    "cik": "1348505",
+    "company": "Palmby Paul Laurence",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1348505/0001437749-25-027948.txt"
+  },
+  {
+    "cik": "1348894",
+    "company": "Goren Andrea",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1348894/0001641172-25-025866.txt"
+  },
+  {
+    "cik": "1349287",
+    "company": "AUSTIN NANCY E",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1349287/0000866273-25-000048.txt"
+  },
+  {
+    "cik": "1349673",
+    "company": "Myman Darin M",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1349673/0001213900-25-081924.txt"
+  },
+  {
+    "cik": "1351303",
+    "company": "Downie Jason H",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1351303/0001213900-25-082006.txt"
+  },
+  {
+    "cik": "1352816",
+    "company": "Branderiz Eric",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1352816/0001058290-25-000299.txt"
+  },
+  {
+    "cik": "1364708",
+    "company": "Costa Mark J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1364708/0001364708-25-000004.txt"
+  },
+  {
+    "cik": "1369568",
+    "company": "CATALYST PHARMACEUTICALS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1369568/0001161697-25-000300.txt"
+  },
+  {
+    "cik": "1369568",
+    "company": "CATALYST PHARMACEUTICALS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1369568/0001161697-25-000301.txt"
+  },
+  {
+    "cik": "1369568",
+    "company": "CATALYST PHARMACEUTICALS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1369568/0001161697-25-000302.txt"
+  },
+  {
+    "cik": "1375365",
+    "company": "Super Micro Computer, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1375365/0001392937-25-000007.txt"
+  },
+  {
+    "cik": "1375365",
+    "company": "Super Micro Computer, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1375365/0001392941-25-000011.txt"
+  },
+  {
+    "cik": "1375365",
+    "company": "Super Micro Computer, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1375365/0001392942-25-000011.txt"
+  },
+  {
+    "cik": "1375365",
+    "company": "Super Micro Computer, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1375365/0001777241-25-000007.txt"
+  },
+  {
+    "cik": "1375365",
+    "company": "Super Micro Computer, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1375365/0001777243-25-000009.txt"
+  },
+  {
+    "cik": "1375365",
+    "company": "Super Micro Computer, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1375365/0001777404-25-000007.txt"
+  },
+  {
+    "cik": "1378590",
+    "company": "Bridgeline Digital, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1378590/0001437749-25-027940.txt"
+  },
+  {
+    "cik": "1379041",
+    "company": "Employers Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1379041/0001391867-25-000005.txt"
+  },
+  {
+    "cik": "1379041",
+    "company": "Employers Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1379041/0001710769-25-000005.txt"
+  },
+  {
+    "cik": "1379041",
+    "company": "Employers Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1379041/0001772537-25-000004.txt"
+  },
+  {
+    "cik": "1379041",
+    "company": "Employers Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1379041/0001914241-25-000005.txt"
+  },
+  {
+    "cik": "1384972",
+    "company": "LEVY JEFFREY M",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1384972/0001127602-25-021013.txt"
+  },
+  {
+    "cik": "1385849",
+    "company": "ENERGY FUELS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1385849/0001385849-25-000032.txt"
+  },
+  {
+    "cik": "1391468",
+    "company": "NORDHOLM BRADFORD T",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1391468/0000845877-25-000227.txt"
+  },
+  {
+    "cik": "1391867",
+    "company": "Sorenson Steven P",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1391867/0001391867-25-000005.txt"
+  },
+  {
+    "cik": "1392937",
+    "company": "Liaw Yih-Shyan Wally",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1392937/0001392937-25-000007.txt"
+  },
+  {
+    "cik": "1392941",
+    "company": "Liu Liang Chiu-Chu Sara",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1392941/0001392941-25-000011.txt"
+  },
+  {
+    "cik": "1392942",
+    "company": "Liang Charles",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1392942/0001392942-25-000011.txt"
+  },
+  {
+    "cik": "1394645",
+    "company": "Reich Samuel J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1394645/0000950170-25-112077.txt"
+  },
+  {
+    "cik": "1396009",
+    "company": "Vulcan Materials CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1396009/0001562180-25-006036.txt"
+  },
+  {
+    "cik": "1401385",
+    "company": "Szot Matthew K",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1401385/0001641172-25-025869.txt"
+  },
+  {
+    "cik": "1402535",
+    "company": "Miller Steve",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1402535/0001161697-25-000301.txt"
+  },
+  {
+    "cik": "1406357",
+    "company": "Warren Andrew",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1406357/0001225208-25-007538.txt"
+  },
+  {
+    "cik": "1408534",
+    "company": "First Guaranty Bancshares, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1408534/0001437749-25-027939.txt"
+  },
+  {
+    "cik": "1408954",
+    "company": "Fife Steven R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1408954/0001628280-25-041347.txt"
+  },
+  {
+    "cik": "1409823",
+    "company": "Cavanah Kevin S",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1409823/0000866273-25-000045.txt"
+  },
+  {
+    "cik": "1415404",
+    "company": "EchoStar CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1415404/0001415889-25-023244.txt"
+  },
+  {
+    "cik": "1417701",
+    "company": "Dolphin James G",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1417701/0001140361-25-033225.txt"
+  },
+  {
+    "cik": "1417926",
+    "company": "INVO Fertility, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1417926/0001641172-25-025865.txt"
+  },
+  {
+    "cik": "1417926",
+    "company": "INVO Fertility, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1417926/0001641172-25-025866.txt"
+  },
+  {
+    "cik": "1417926",
+    "company": "INVO Fertility, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1417926/0001641172-25-025867.txt"
+  },
+  {
+    "cik": "1417926",
+    "company": "INVO Fertility, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1417926/0001641172-25-025868.txt"
+  },
+  {
+    "cik": "1417926",
+    "company": "INVO Fertility, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1417926/0001641172-25-025869.txt"
+  },
+  {
+    "cik": "1419536",
+    "company": "Capital Bancorp Inc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1419536/0001754029-25-000012.txt"
+  },
+  {
+    "cik": "1420590",
+    "company": "MURDOCH JAMES R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1420590/0001104659-25-084935.txt"
+  },
+  {
+    "cik": "1428491",
+    "company": "Lazzaris Diane",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1428491/0000950170-25-112018.txt"
+  },
+  {
+    "cik": "1437402",
+    "company": "ARDELYX, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1437402/0001628280-25-041338.txt"
+  },
+  {
+    "cik": "1437402",
+    "company": "ARDELYX, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1437402/0001628280-25-041339.txt"
+  },
+  {
+    "cik": "1438472",
+    "company": "MIAMI INTERNATIONAL HOLDINGS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1438472/0002080477-25-000009.txt"
+  },
+  {
+    "cik": "1438472",
+    "company": "MIAMI INTERNATIONAL HOLDINGS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1438472/0002080506-25-000002.txt"
+  },
+  {
+    "cik": "1438533",
+    "company": "Travere Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1438533/0001415889-25-023209.txt"
+  },
+  {
+    "cik": "1442645",
+    "company": "MALONE EVAN DANIEL",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1442645/0001225208-25-007522.txt"
+  },
+  {
+    "cik": "1450669",
+    "company": "Drahozal Christopher R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1450669/0001450669-25-000003.txt"
+  },
+  {
+    "cik": "1452301",
+    "company": "Audia Damon J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1452301/0001452301-25-000006.txt"
+  },
+  {
+    "cik": "1452383",
+    "company": "Sennesael Kris",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1452383/0001266824-25-000176.txt"
+  },
+  {
+    "cik": "1452645",
+    "company": "Leonsis Theodore",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1452645/0001415889-25-023211.txt"
+  },
+  {
+    "cik": "1455971",
+    "company": "Tompkins Mark N.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1455971/0001213900-25-081957.txt"
+  },
+  {
+    "cik": "1455971",
+    "company": "Tompkins Mark N.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1455971/0001213900-25-081959.txt"
+  },
+  {
+    "cik": "1456385",
+    "company": "Zamiska Gene M.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1456385/0001266824-25-000180.txt"
+  },
+  {
+    "cik": "1458737",
+    "company": "Graham Andrew L.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1458737/0000897069-25-001391.txt"
+  },
+  {
+    "cik": "1463220",
+    "company": "KIM NEIL Y.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1463220/0001628280-25-041272.txt"
+  },
+  {
+    "cik": "1468302",
+    "company": "Saks Michael",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1468302/0001437749-25-027964.txt"
+  },
+  {
+    "cik": "1468776",
+    "company": "Shasta Theodore",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1468776/0000814585-25-000031.txt"
+  },
+  {
+    "cik": "1469367",
+    "company": "Sunrun Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1469367/0001469367-25-000154.txt"
+  },
+  {
+    "cik": "1473844",
+    "company": "Stellar Bancorp, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1473844/0001654242-25-000008.txt"
+  },
+  {
+    "cik": "1474432",
+    "company": "Pure Storage, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1474432/0001651902-25-000005.txt"
+  },
+  {
+    "cik": "1474980",
+    "company": "Barnds Thomas",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1474980/0000950170-25-112105.txt"
+  },
+  {
+    "cik": "1475179",
+    "company": "Palumbo Robert",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1475179/0000950170-25-112107.txt"
+  },
+  {
+    "cik": "1476034",
+    "company": "Metropolitan Bank Holding Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1476034/0001415889-25-023229.txt"
+  },
+  {
+    "cik": "1478037",
+    "company": "Abdalla Zein",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1478037/0001058290-25-000312.txt"
+  },
+  {
+    "cik": "1480772",
+    "company": "Zhou Jeff",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1480772/0001214659-25-012975.txt"
+  },
+  {
+    "cik": "1482107",
+    "company": "Oh Irene H",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1482107/0001069157-25-000102.txt"
+  },
+  {
+    "cik": "1483120",
+    "company": "Herring Edward",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1483120/0001213900-25-082006.txt"
+  },
+  {
+    "cik": "1487654",
+    "company": "Zamani Payam",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1487654/0001628280-25-041271.txt"
+  },
+  {
+    "cik": "1487815",
+    "company": "Cui Xiangmin",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1487815/0001415889-25-023258.txt"
+  },
+  {
+    "cik": "1489054",
+    "company": "Ranelli John",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1489054/0000950170-25-111980.txt"
+  },
+  {
+    "cik": "1489550",
+    "company": "Wupen Yuen",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1489550/0001415889-25-023267.txt"
+  },
+  {
+    "cik": "1492763",
+    "company": "PEABODY MARK",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1492763/0001628280-25-041289.txt"
+  },
+  {
+    "cik": "1492765",
+    "company": "YOUNG STEPHEN DEAN",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1492765/0001562180-25-006033.txt"
+  },
+  {
+    "cik": "1501993",
+    "company": "Connor Martin P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1501993/0000794170-25-000068.txt"
+  },
+  {
+    "cik": "1506293",
+    "company": "PINTEREST, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1506293/0001506293-25-000210.txt"
+  },
+  {
+    "cik": "1509559",
+    "company": "Paulson Larry",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1509559/0001828536-25-000125.txt"
+  },
+  {
+    "cik": "1512499",
+    "company": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1512499/0000897069-25-001403.txt"
+  },
+  {
+    "cik": "1514429",
+    "company": "Wolf Christine Ann",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1514429/0000950170-25-112027.txt"
+  },
+  {
+    "cik": "1519321",
+    "company": "HEWITT JOHN R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1519321/0000866273-25-000044.txt"
+  },
+  {
+    "cik": "1521332",
+    "company": "Aptiv PLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1521332/0000950170-25-111944.txt"
+  },
+  {
+    "cik": "1521332",
+    "company": "Aptiv PLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1521332/0000950170-25-111945.txt"
+  },
+  {
+    "cik": "1524273",
+    "company": "Rascoff Spencer M",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1524273/0000891103-25-000138.txt"
+  },
+  {
+    "cik": "1524598",
+    "company": "West Fay",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1524598/0001628280-25-041273.txt"
+  },
+  {
+    "cik": "1525504",
+    "company": "Long Nicholas T.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1525504/0000110471-25-000139.txt"
+  },
+  {
+    "cik": "1526190",
+    "company": "Brazier Allan J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1526190/0000950170-25-111945.txt"
+  },
+  {
+    "cik": "1528287",
+    "company": "NeuroPace Inc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1528287/0001415889-25-023212.txt"
+  },
+  {
+    "cik": "1528287",
+    "company": "NeuroPace Inc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1528287/0001415889-25-023213.txt"
+  },
+  {
+    "cik": "1529274",
+    "company": "ALKAMI TECHNOLOGY, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1529274/0001333570-25-000005.txt"
+  },
+  {
+    "cik": "1529864",
+    "company": "Enova International, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1529864/0000950170-25-111975.txt"
+  },
+  {
+    "cik": "1530267",
+    "company": "Soliday Lance A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1530267/0001225208-25-007530.txt"
+  },
+  {
+    "cik": "1531152",
+    "company": "BJ's Wholesale Club Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1531152/0001531152-25-000107.txt"
+  },
+  {
+    "cik": "1531152",
+    "company": "BJ's Wholesale Club Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1531152/0001531152-25-000109.txt"
+  },
+  {
+    "cik": "1533175",
+    "company": "Becker Joel",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1533175/0001415889-25-023212.txt"
+  },
+  {
+    "cik": "1533552",
+    "company": "Melton Christopher",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1533552/0001641172-25-025808.txt"
+  },
+  {
+    "cik": "1536512",
+    "company": "Holder Julie Fasone",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1536512/0001536512-25-000003.txt"
+  },
+  {
+    "cik": "1543151",
+    "company": "Uber Technologies, Inc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1543151/0001562180-25-006037.txt"
+  },
+  {
+    "cik": "1544184",
+    "company": "BUTLER ERIC L",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1544184/0001544184-25-000003.txt"
+  },
+  {
+    "cik": "1548051",
+    "company": "Leposky Mark F",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1548051/0000837465-25-000083.txt"
+  },
+  {
+    "cik": "1550860",
+    "company": "Fisher Cynthia A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1550860/0000950170-25-111998.txt"
+  },
+  {
+    "cik": "1551277",
+    "company": "Lynch Brian P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1551277/0000837465-25-000081.txt"
+  },
+  {
+    "cik": "1553643",
+    "company": "RELMADA THERAPEUTICS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1553643/0001213900-25-081837.txt"
+  },
+  {
+    "cik": "1553895",
+    "company": "Patsalos-Fox Michael",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1553895/0001058290-25-000287.txt"
+  },
+  {
+    "cik": "1554099",
+    "company": "Ross Andrew D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1554099/0001628280-25-041311.txt"
+  },
+  {
+    "cik": "1554687",
+    "company": "Pessina Stefano",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1554687/0000950170-25-111882.txt"
+  },
+  {
+    "cik": "1555186",
+    "company": "Rainer David I",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1555186/0001562180-25-006039.txt"
+  },
+  {
+    "cik": "1556313",
+    "company": "Vizi Bradley",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1556313/0001437749-25-027967.txt"
+  },
+  {
+    "cik": "1556355",
+    "company": "Mathew Aby J.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1556355/0001628280-25-041304.txt"
+  },
+  {
+    "cik": "1558398",
+    "company": "Mackay Leo S. Jr.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1558398/0001058290-25-000289.txt"
+  },
+  {
+    "cik": "1558913",
+    "company": "Cohen Scot",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1558913/0001641172-25-025802.txt"
+  },
+  {
+    "cik": "1561100",
+    "company": "Ali Wajid",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1561100/0001415889-25-023266.txt"
+  },
+  {
+    "cik": "1561539",
+    "company": "Zakrowski Donald A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1561539/0000059478-25-000234.txt"
+  },
+  {
+    "cik": "1561550",
+    "company": "Datadog, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1561550/0000950170-25-112055.txt"
+  },
+  {
+    "cik": "1562088",
+    "company": "Duolingo, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1562088/0001562088-25-000198.txt"
+  },
+  {
+    "cik": "1562088",
+    "company": "Duolingo, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1562088/0001562088-25-000199.txt"
+  },
+  {
+    "cik": "1565687",
+    "company": "Intapp, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1565687/0001565687-25-000064.txt"
+  },
+  {
+    "cik": "1565832",
+    "company": "TRAVERSA SERGIO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1565832/0001213900-25-081837.txt"
+  },
+  {
+    "cik": "1566186",
+    "company": "Deskus Archana",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1566186/0001058290-25-000307.txt"
+  },
+  {
+    "cik": "1566600",
+    "company": "Cassel Charles T. III",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1566600/0001829126-25-006844.txt"
+  },
+  {
+    "cik": "1568884",
+    "company": "Ness Trevor",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1568884/0001568884-25-000004.txt"
+  },
+  {
+    "cik": "1571482",
+    "company": "McAlindon Julie A.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1571482/0001571482-25-000003.txt"
+  },
+  {
+    "cik": "1571949",
+    "company": "Intercontinental Exchange, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1571949/0000950170-25-111973.txt"
+  },
+  {
+    "cik": "1574085",
+    "company": "Braemar Hotels & Resorts Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1574085/0001104659-25-084767.txt"
+  },
+  {
+    "cik": "1575124",
+    "company": "Hagedorn Christopher",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1575124/0001443984-25-000247.txt"
+  },
+  {
+    "cik": "1576359",
+    "company": "T-Mobile Global Zwischenholding GmbH",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1576359/0001140361-25-033206.txt"
+  },
+  {
+    "cik": "1576360",
+    "company": "T-Mobile Global Holding GmbH",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1576360/0001140361-25-033206.txt"
+  },
+  {
+    "cik": "1577452",
+    "company": "Thomas Jennifer L.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1577452/0000837465-25-000085.txt"
+  },
+  {
+    "cik": "1577827",
+    "company": "Ivanov Penko Krassimir",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1577827/0001577827-25-000007.txt"
+  },
+  {
+    "cik": "1578925",
+    "company": "Hentschke Airton L",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1578925/0001062993-25-015053.txt"
+  },
+  {
+    "cik": "1580345",
+    "company": "TriplePoint Venture Growth BDC Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1580345/0001594983-25-000008.txt"
+  },
+  {
+    "cik": "1580345",
+    "company": "TriplePoint Venture Growth BDC Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1580345/0001594986-25-000008.txt"
+  },
+  {
+    "cik": "1580670",
+    "company": "LGI Homes, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1580670/0001580670-25-000061.txt"
+  },
+  {
+    "cik": "1581760",
+    "company": "Life360, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1581760/0001581760-25-000197.txt"
+  },
+  {
+    "cik": "1582071",
+    "company": "Burger Elizabeth",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1582071/0000950170-25-111911.txt"
+  },
+  {
+    "cik": "1584218",
+    "company": "Okawa Cary M.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1584218/0001415889-25-023264.txt"
+  },
+  {
+    "cik": "1585144",
+    "company": "Merdian Charles Michael",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1585144/0001580670-25-000061.txt"
+  },
+  {
+    "cik": "1587529",
+    "company": "Ramsey Gregory",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1587529/0000845877-25-000228.txt"
+  },
+  {
+    "cik": "1592539",
+    "company": "Schulz David S.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1592539/0000950170-25-112009.txt"
+  },
+  {
+    "cik": "1594983",
+    "company": "Labe James",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1594983/0001594983-25-000008.txt"
+  },
+  {
+    "cik": "1594986",
+    "company": "Srivastava Sajal",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1594986/0001594986-25-000008.txt"
+  },
+  {
+    "cik": "1595845",
+    "company": "LICH BRAD A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1595845/0001595845-25-000003.txt"
+  },
+  {
+    "cik": "1597213",
+    "company": "Deutsche Telekom Holding B.V.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1597213/0001140361-25-033206.txt"
+  },
+  {
+    "cik": "1599117",
+    "company": "Mentor Capital, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1599117/0001632909-25-000019.txt"
+  },
+  {
+    "cik": "1600438",
+    "company": "GMS Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1600438/0001628280-25-041287.txt"
+  },
+  {
+    "cik": "1601830",
+    "company": "RECURSION PHARMACEUTICALS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1601830/0001601830-25-000136.txt"
+  },
+  {
+    "cik": "1602196",
+    "company": "Johnson Simon",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1602196/0001193125-25-191107.txt"
+  },
+  {
+    "cik": "1602532",
+    "company": "Accel-KKR Growth Capital Partners II, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1602532/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "1602533",
+    "company": "Accel-KKR Growth Capital Partners II Strategic Fund, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1602533/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "1604665",
+    "company": "Westlake Chemical Partners LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1604665/0002030037-25-000006.txt"
+  },
+  {
+    "cik": "1609695",
+    "company": "Knie Robb",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1609695/0001213900-25-081945.txt"
+  },
+  {
+    "cik": "1610535",
+    "company": "Richardson Nina",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1610535/0001415889-25-023226.txt"
+  },
+  {
+    "cik": "1611408",
+    "company": "Binder Jonathan",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1611408/0001829126-25-006846.txt"
+  },
+  {
+    "cik": "1612127",
+    "company": "Salen Kristina",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1612127/0001225208-25-007535.txt"
+  },
+  {
+    "cik": "1612551",
+    "company": "Munshi Amit",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1612551/0001193125-25-191463.txt"
+  },
+  {
+    "cik": "1613111",
+    "company": "Van Heel Kenneth",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1613111/0001214659-25-013006.txt"
+  },
+  {
+    "cik": "1613438",
+    "company": "Noto Anthony",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1613438/0001818874-25-000193.txt"
+  },
+  {
+    "cik": "1614039",
+    "company": "Strickler Todd D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1614039/0000950170-25-111930.txt"
+  },
+  {
+    "cik": "1615469",
+    "company": "Shetty Manoj",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1615469/0001628280-25-041330.txt"
+  },
+  {
+    "cik": "1615830",
+    "company": "Tailwater Capital LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1615830/0001213900-25-082006.txt"
+  },
+  {
+    "cik": "1615903",
+    "company": "Intercorp Financial Services Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1615903/0000950170-25-111961.txt"
+  },
+  {
+    "cik": "1618247",
+    "company": "Morrison Jodie Pope",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618247/0001193125-25-191452.txt"
+  },
+  {
+    "cik": "1618273",
+    "company": "Kalowski Lee",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618273/0001193125-25-191442.txt"
+  },
+  {
+    "cik": "1618673",
+    "company": "Performance Food Group Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618673/0000950170-25-112044.txt"
+  },
+  {
+    "cik": "1618673",
+    "company": "Performance Food Group Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618673/0000950170-25-112046.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111882.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111883.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111906.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111907.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111911.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111917.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111919.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111920.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111923.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0000950170-25-111924.txt"
+  },
+  {
+    "cik": "1618921",
+    "company": "Walgreens Boots Alliance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1618921/0001193125-25-191100.txt"
+  },
+  {
+    "cik": "1621270",
+    "company": "Murray Michael J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1621270/0001062993-25-015040.txt"
+  },
+  {
+    "cik": "1622058",
+    "company": "Troendle August J.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622058/0001622058-25-000004.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-111989.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-111998.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-112002.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-112010.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-112015.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-112024.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-112034.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-112035.txt"
+  },
+  {
+    "cik": "1622194",
+    "company": "Easterly Government Properties, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1622194/0000950170-25-112037.txt"
+  },
+  {
+    "cik": "1626201",
+    "company": "West Tony",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1626201/0001562180-25-006037.txt"
+  },
+  {
+    "cik": "1628328",
+    "company": "Morben Paul Keith",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1628328/0001415889-25-023265.txt"
+  },
+  {
+    "cik": "1628619",
+    "company": "Barra Ornella",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1628619/0000950170-25-111883.txt"
+  },
+  {
+    "cik": "1632909",
+    "company": "Billingsley Chester",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1632909/0001632909-25-000019.txt"
+  },
+  {
+    "cik": "1633186",
+    "company": "Berard Todd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1633186/0001628280-25-041299.txt"
+  },
+  {
+    "cik": "1633633",
+    "company": "Ibe Michael P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1633633/0000950170-25-112035.txt"
+  },
+  {
+    "cik": "1633978",
+    "company": "Lumentum Holdings Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1633978/0001415889-25-023266.txt"
+  },
+  {
+    "cik": "1633978",
+    "company": "Lumentum Holdings Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1633978/0001415889-25-023267.txt"
+  },
+  {
+    "cik": "1635393",
+    "company": "Daly Richard J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1635393/0001161697-25-000300.txt"
+  },
+  {
+    "cik": "1640384",
+    "company": "LM FUNDING AMERICA, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1640384/0000897069-25-001389.txt"
+  },
+  {
+    "cik": "1640384",
+    "company": "LM FUNDING AMERICA, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1640384/0000897069-25-001391.txt"
+  },
+  {
+    "cik": "1640384",
+    "company": "LM FUNDING AMERICA, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1640384/0000897069-25-001393.txt"
+  },
+  {
+    "cik": "1640384",
+    "company": "LM FUNDING AMERICA, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1640384/0000897069-25-001395.txt"
+  },
+  {
+    "cik": "1640384",
+    "company": "LM FUNDING AMERICA, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1640384/0000897069-25-001397.txt"
+  },
+  {
+    "cik": "1640384",
+    "company": "LM FUNDING AMERICA, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1640384/0000897069-25-001399.txt"
+  },
+  {
+    "cik": "1645073",
+    "company": "Anderson Aaron",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1645073/0000950103-25-010935.txt"
+  },
+  {
+    "cik": "1645270",
+    "company": "Dineen John M.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1645270/0001058290-25-000305.txt"
+  },
+  {
+    "cik": "1645449",
+    "company": "Daul Ty P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1645449/0000950170-25-112096.txt"
+  },
+  {
+    "cik": "1648960",
+    "company": "Myseum, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1648960/0001213900-25-081924.txt"
+  },
+  {
+    "cik": "1650291",
+    "company": "Decheng Capital China Life Sciences USD Fund II, L.P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1650291/0001415889-25-023258.txt"
+  },
+  {
+    "cik": "1650372",
+    "company": "Atlassian Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1650372/0001562180-25-006034.txt"
+  },
+  {
+    "cik": "1650372",
+    "company": "Atlassian Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1650372/0001562180-25-006035.txt"
+  },
+  {
+    "cik": "1650663",
+    "company": "Curtis Alan R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1650663/0000073756-25-000168.txt"
+  },
+  {
+    "cik": "1651542",
+    "company": "Kahn Roger E.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1651542/0001437749-25-027940.txt"
+  },
+  {
+    "cik": "1651669",
+    "company": "Le Phong",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1651669/0000950170-25-111976.txt"
+  },
+  {
+    "cik": "1651902",
+    "company": "Colgrove John",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1651902/0001651902-25-000005.txt"
+  },
+  {
+    "cik": "1653720",
+    "company": "McCree Douglas I.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1653720/0000897069-25-001395.txt"
+  },
+  {
+    "cik": "1653728",
+    "company": "Gould Carollinn",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1653728/0000897069-25-001389.txt"
+  },
+  {
+    "cik": "1654242",
+    "company": "Jeter Frances H.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1654242/0001654242-25-000008.txt"
+  },
+  {
+    "cik": "1654849",
+    "company": "DAS SANJIV",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1654849/0001883085-25-000174.txt"
+  },
+  {
+    "cik": "1654909",
+    "company": "Bauer Jake",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1654909/0000950170-25-112008.txt"
+  },
+  {
+    "cik": "1655400",
+    "company": "Hsieh Anthony Li",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1655400/0001831631-25-000172.txt"
+  },
+  {
+    "cik": "1658282",
+    "company": "Dizon Romeo R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1658282/0000950170-25-112112.txt"
+  },
+  {
+    "cik": "1660951",
+    "company": "Mink Kim Ann",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1660951/0001660951-25-000004.txt"
+  },
+  {
+    "cik": "1661779",
+    "company": "STARTENGINE CROWDFUNDING, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1661779/0001104659-25-084685.txt"
+  },
+  {
+    "cik": "1661998",
+    "company": "Q32 Bio Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1661998/0001193125-25-191442.txt"
+  },
+  {
+    "cik": "1661998",
+    "company": "Q32 Bio Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1661998/0001193125-25-191447.txt"
+  },
+  {
+    "cik": "1661998",
+    "company": "Q32 Bio Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1661998/0001193125-25-191452.txt"
+  },
+  {
+    "cik": "1666120",
+    "company": "Cannon-Brookes Michael",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1666120/0001562180-25-006035.txt"
+  },
+  {
+    "cik": "1666121",
+    "company": "Farquhar Scott",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1666121/0001562180-25-006034.txt"
+  },
+  {
+    "cik": "1667436",
+    "company": "Witczak Eric James",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1667436/0001174850-25-000045.txt"
+  },
+  {
+    "cik": "1668233",
+    "company": "TEO GARY",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1668233/0001069157-25-000100.txt"
+  },
+  {
+    "cik": "1668397",
+    "company": "Medpace Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1668397/0001622058-25-000004.txt"
+  },
+  {
+    "cik": "1668397",
+    "company": "Medpace Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1668397/0001677418-25-000003.txt"
+  },
+  {
+    "cik": "1669811",
+    "company": "Donnelley Financial Solutions, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1669811/0000950170-25-111977.txt"
+  },
+  {
+    "cik": "1670076",
+    "company": "Frontier Group Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1670076/0001562180-25-006032.txt"
+  },
+  {
+    "cik": "1671674",
+    "company": "Aguilar Luis A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1671674/0000950170-25-111977.txt"
+  },
+  {
+    "cik": "1674106",
+    "company": "Tran Benjamin B",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1674106/0001641172-25-025851.txt"
+  },
+  {
+    "cik": "1674110",
+    "company": "BRESSLER BENJAMIN",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1674110/0000897069-25-001403.txt"
+  },
+  {
+    "cik": "1674244",
+    "company": "DUKES LAURA ALLISON",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1674244/0001674244-25-000005.txt"
+  },
+  {
+    "cik": "1674930",
+    "company": "Fulgent Genetics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1674930/0001253820-25-000006.txt"
+  },
+  {
+    "cik": "1674930",
+    "company": "Fulgent Genetics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1674930/0001302110-25-000006.txt"
+  },
+  {
+    "cik": "1674930",
+    "company": "Fulgent Genetics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1674930/0001684532-25-000010.txt"
+  },
+  {
+    "cik": "1674930",
+    "company": "Fulgent Genetics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1674930/0001819718-25-000018.txt"
+  },
+  {
+    "cik": "1677418",
+    "company": "BURWIG SUSAN E",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1677418/0001677418-25-000003.txt"
+  },
+  {
+    "cik": "1677940",
+    "company": "BeyondSpring Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1677940/0001415889-25-023258.txt"
+  },
+  {
+    "cik": "1679130",
+    "company": "BOLDEA LUCIAN",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1679130/0001679130-25-000004.txt"
+  },
+  {
+    "cik": "1680979",
+    "company": "Bromberg Matthew S",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1680979/0001680979-25-000005.txt"
+  },
+  {
+    "cik": "1682712",
+    "company": "SHEETS JUSTIN D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1682712/0000866273-25-000049.txt"
+  },
+  {
+    "cik": "1683151",
+    "company": "Foster Karen A.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1683151/0001628280-25-041303.txt"
+  },
+  {
+    "cik": "1684532",
+    "company": "Gao Hanlin",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1684532/0001684532-25-000010.txt"
+  },
+  {
+    "cik": "1688739",
+    "company": "Stockton Richard J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1688739/0001104659-25-084767.txt"
+  },
+  {
+    "cik": "1689126",
+    "company": "Clark Thomas Eugene",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1689126/0001628280-25-041324.txt"
+  },
+  {
+    "cik": "1690820",
+    "company": "CARVANA CO.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1690820/0001700548-25-000046.txt"
+  },
+  {
+    "cik": "1690820",
+    "company": "CARVANA CO.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1690820/0001700548-25-000048.txt"
+  },
+  {
+    "cik": "1697500",
+    "company": "Solaris Energy Infrastructure, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1697500/0001415889-25-023216.txt"
+  },
+  {
+    "cik": "1699136",
+    "company": "Cactus, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1699136/0001699136-25-000121.txt"
+  },
+  {
+    "cik": "1699136",
+    "company": "Cactus, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1699136/0001699136-25-000122.txt"
+  },
+  {
+    "cik": "1699136",
+    "company": "Cactus, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1699136/0001699136-25-000123.txt"
+  },
+  {
+    "cik": "1700548",
+    "company": "GARCIA ERNEST C. III",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1700548/0001700548-25-000046.txt"
+  },
+  {
+    "cik": "1700548",
+    "company": "GARCIA ERNEST C. III",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1700548/0001700548-25-000048.txt"
+  },
+  {
+    "cik": "1701688",
+    "company": "Bender Scott",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1701688/0001699136-25-000122.txt"
+  },
+  {
+    "cik": "1701689",
+    "company": "Bender Joel",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1701689/0001699136-25-000123.txt"
+  },
+  {
+    "cik": "1701768",
+    "company": "Cactus WH Enterprises, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1701768/0001699136-25-000121.txt"
+  },
+  {
+    "cik": "1701898",
+    "company": "Hausmann Bruce Andrew",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1701898/0001562180-25-006031.txt"
+  },
+  {
+    "cik": "1702521",
+    "company": "Weichai America Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1702521/0001213900-25-081721.txt"
+  },
+  {
+    "cik": "1702924",
+    "company": "WRAP TECHNOLOGIES, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1702924/0001641172-25-025802.txt"
+  },
+  {
+    "cik": "1703252",
+    "company": "Shandong Heavy Industry Group Co., Ltd.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1703252/0001213900-25-081721.txt"
+  },
+  {
+    "cik": "1703367",
+    "company": "Weichai Power Co., Ltd.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1703367/0001213900-25-081721.txt"
+  },
+  {
+    "cik": "1704336",
+    "company": "Cloonan Michael",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1704336/0002036042-25-000051.txt"
+  },
+  {
+    "cik": "1706594",
+    "company": "GILYARD REGINALD HAROLD",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1706594/0001873923-25-000121.txt"
+  },
+  {
+    "cik": "1707297",
+    "company": "Jacobs Ian Seth",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1707297/0001213900-25-081956.txt"
+  },
+  {
+    "cik": "1707297",
+    "company": "Jacobs Ian Seth",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1707297/0001213900-25-081958.txt"
+  },
+  {
+    "cik": "1707469",
+    "company": "Scarlett Kathleen",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1707469/0001062993-25-015051.txt"
+  },
+  {
+    "cik": "1707921",
+    "company": "ECP ControlCo, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1707921/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "1708662",
+    "company": "Minnix Lanesha",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1708662/0001193125-25-191100.txt"
+  },
+  {
+    "cik": "1710072",
+    "company": "Edgewise Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1710072/0001853529-25-000003.txt"
+  },
+  {
+    "cik": "1710146",
+    "company": "Tailwater Energy Fund III LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1710146/0001213900-25-082006.txt"
+  },
+  {
+    "cik": "1710164",
+    "company": "Powell Christopher M",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1710164/0001415889-25-023216.txt"
+  },
+  {
+    "cik": "1710769",
+    "company": "McColgan Michael J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1710769/0001710769-25-000005.txt"
+  },
+  {
+    "cik": "1711786",
+    "company": "Hoth Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1711786/0001213900-25-081945.txt"
+  },
+  {
+    "cik": "1714891",
+    "company": "Witz Jennifer C",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1714891/0001225208-25-007532.txt"
+  },
+  {
+    "cik": "1717115",
+    "company": "Tempus AI, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1717115/0001415889-25-023211.txt"
+  },
+  {
+    "cik": "1723128",
+    "company": "Amneal Pharmaceuticals, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1723128/0001781149-25-000006.txt"
+  },
+  {
+    "cik": "1725272",
+    "company": "Ertel Thomas R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1725272/0001828536-25-000127.txt"
+  },
+  {
+    "cik": "1726198",
+    "company": "ENERGY CAPITAL PARTNERS IV-A, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1726198/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "1726216",
+    "company": "ENERGY CAPITAL PARTNERS IV-B, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1726216/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "1726217",
+    "company": "ENERGY CAPITAL PARTNERS IV-C, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1726217/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "1726219",
+    "company": "ENERGY CAPITAL PARTNERS IV-D, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1726219/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "1726369",
+    "company": "Yang Emily",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1726369/0000950170-25-112051.txt"
+  },
+  {
+    "cik": "1726500",
+    "company": "Bali Vinita",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1726500/0001058290-25-000295.txt"
+  },
+  {
+    "cik": "1726978",
+    "company": "Goosehead Insurance, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1726978/0001726978-25-000132.txt"
+  },
+  {
+    "cik": "1728090",
+    "company": "La Lande Rashida",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1728090/0001728090-25-000006.txt"
+  },
+  {
+    "cik": "1729518",
+    "company": "Tan Irving",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1729518/0001266824-25-000178.txt"
+  },
+  {
+    "cik": "1736297",
+    "company": "Astera Labs, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1736297/0001736297-25-000122.txt"
+  },
+  {
+    "cik": "1736814",
+    "company": "Decheng Capital China Life Sciences USD Fund III, L.P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1736814/0001415889-25-023258.txt"
+  },
+  {
+    "cik": "1737603",
+    "company": "Pigg Randy L.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1737603/0001562180-25-006036.txt"
+  },
+  {
+    "cik": "1737706",
+    "company": "Seadrill Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1737706/0000950170-25-111926.txt"
+  },
+  {
+    "cik": "1737706",
+    "company": "Seadrill Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1737706/0000950170-25-111930.txt"
+  },
+  {
+    "cik": "1737706",
+    "company": "Seadrill Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1737706/0001193125-25-191104.txt"
+  },
+  {
+    "cik": "1737706",
+    "company": "Seadrill Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1737706/0001193125-25-191107.txt"
+  },
+  {
+    "cik": "1737706",
+    "company": "Seadrill Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1737706/0001193125-25-191161.txt"
+  },
+  {
+    "cik": "1737782",
+    "company": "Jones Mark E. Jr.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1737782/0001726978-25-000132.txt"
+  },
+  {
+    "cik": "1737995",
+    "company": "Sharps Technology Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1737995/0001641172-25-025871.txt"
+  },
+  {
+    "cik": "1738443",
+    "company": "Grasso Alfred",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1738443/0001415889-25-023248.txt"
+  },
+  {
+    "cik": "1738830",
+    "company": "Sarcevic Ademir",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1738830/0001127602-25-021017.txt"
+  },
+  {
+    "cik": "1738950",
+    "company": "Silvent Karima",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1738950/0001058290-25-000293.txt"
+  },
+  {
+    "cik": "1740332",
+    "company": "RESIDEO TECHNOLOGIES, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1740332/0001415889-25-023226.txt"
+  },
+  {
+    "cik": "1741304",
+    "company": "STEELE JEANNA",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1741304/0001469367-25-000154.txt"
+  },
+  {
+    "cik": "1741560",
+    "company": "Unterseher Loren A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1741560/0001415889-25-023235.txt"
+  },
+  {
+    "cik": "1747133",
+    "company": "ACCEL-KKR GROWTH CAPITAL PARTNERS III, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1747133/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "1747821",
+    "company": "Decheng Capital Management III (Cayman), LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1747821/0001415889-25-023258.txt"
+  },
+  {
+    "cik": "1748399",
+    "company": "Chase Valerie",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1748399/0000950170-25-112101.txt"
+  },
+  {
+    "cik": "1750149",
+    "company": "Inhibikase Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1750149/0001193125-25-191463.txt"
+  },
+  {
+    "cik": "1750735",
+    "company": "Meridian Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1750735/0001751807-25-000005.txt"
+  },
+  {
+    "cik": "1751807",
+    "company": "Imbesi Anthony Mark",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1751807/0001751807-25-000005.txt"
+  },
+  {
+    "cik": "1751906",
+    "company": "Mills Frederick J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1751906/0000897069-25-001393.txt"
+  },
+  {
+    "cik": "1754029",
+    "company": "Levitt Randall James",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1754029/0001754029-25-000012.txt"
+  },
+  {
+    "cik": "1754499",
+    "company": "O'Brien Brandon",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1754499/0001754499-25-000023.txt"
+  },
+  {
+    "cik": "1755922",
+    "company": "Surdykowski Andrew J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1755922/0000950170-25-111973.txt"
+  },
+  {
+    "cik": "1760265",
+    "company": "Jung Alexandra A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1760265/0000906163-25-000102.txt"
+  },
+  {
+    "cik": "1764073",
+    "company": "Fielding Donna",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1764073/0001628280-25-041322.txt"
+  },
+  {
+    "cik": "1764478",
+    "company": "Hickey Glenn F.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1764478/0000837465-25-000082.txt"
+  },
+  {
+    "cik": "1768643",
+    "company": "Bisio Ronald",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1768643/0000864749-25-000258.txt"
+  },
+  {
+    "cik": "1768901",
+    "company": "Whitmire Brett R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1768901/0000950170-25-112042.txt"
+  },
+  {
+    "cik": "1769628",
+    "company": "CoreWeave, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1769628/0001415889-25-023219.txt"
+  },
+  {
+    "cik": "1769628",
+    "company": "CoreWeave, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1769628/0001415889-25-023220.txt"
+  },
+  {
+    "cik": "1769818",
+    "company": "Brown Tracey D",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1769818/0000950170-25-111907.txt"
+  },
+  {
+    "cik": "1770906",
+    "company": "Brennan Alice C",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1770906/0001437749-25-027914.txt"
+  },
+  {
+    "cik": "1772518",
+    "company": "Ridloff Elena",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1772518/0002036042-25-000050.txt"
+  },
+  {
+    "cik": "1772523",
+    "company": "Bulmer Donald S.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1772523/0000950170-25-112046.txt"
+  },
+  {
+    "cik": "1772537",
+    "company": "de Figueiredo Joao M",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1772537/0001772537-25-000004.txt"
+  },
+  {
+    "cik": "1772921",
+    "company": "OneWater Marine Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1772921/0001772921-25-000046.txt"
+  },
+  {
+    "cik": "1773751",
+    "company": "Hims & Hers Health, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1773751/0001773751-25-000285.txt"
+  },
+  {
+    "cik": "1773914",
+    "company": "Silbermann Benjamin",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1773914/0001506293-25-000210.txt"
+  },
+  {
+    "cik": "1775509",
+    "company": "Sud Anjali",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1775509/0001225208-25-007526.txt"
+  },
+  {
+    "cik": "1776352",
+    "company": "Wallace Eli M.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1776352/0000950170-25-111992.txt"
+  },
+  {
+    "cik": "1776941",
+    "company": "Carpenter Zachary",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1776941/0000845877-25-000226.txt"
+  },
+  {
+    "cik": "1777241",
+    "company": "CLEGG DON W",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1777241/0001777241-25-000007.txt"
+  },
+  {
+    "cik": "1777243",
+    "company": "KAO GEORGE",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1777243/0001777243-25-000009.txt"
+  },
+  {
+    "cik": "1777404",
+    "company": "WEIGAND DAVID E",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1777404/0001777404-25-000007.txt"
+  },
+  {
+    "cik": "1779978",
+    "company": "Tipirneni Praveen P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1779978/0000950170-25-112020.txt"
+  },
+  {
+    "cik": "1780525",
+    "company": "Newstead Jennifer",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1780525/0000950103-25-010933.txt"
+  },
+  {
+    "cik": "1781149",
+    "company": "Kiely John",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1781149/0001781149-25-000006.txt"
+  },
+  {
+    "cik": "1781975",
+    "company": "ACCEL-KKR CAPITAL PARTNERS CV III, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1781975/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "1783398",
+    "company": "UWM Holdings Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1783398/0001841794-25-000060.txt"
+  },
+  {
+    "cik": "1783518",
+    "company": "Jacobson Matthew",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1783518/0000950170-25-112055.txt"
+  },
+  {
+    "cik": "1785330",
+    "company": "INTERCORP PERU LTD",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1785330/0000950170-25-111961.txt"
+  },
+  {
+    "cik": "1785553",
+    "company": "Gridley Catherine A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1785553/0000950170-25-111965.txt"
+  },
+  {
+    "cik": "1785595",
+    "company": "Baxter Nathan Eric",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1785595/0001443984-25-000244.txt"
+  },
+  {
+    "cik": "1790712",
+    "company": "Lamkin Jeffrey B.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1790712/0001772921-25-000046.txt"
+  },
+  {
+    "cik": "1792789",
+    "company": "DoorDash, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1792789/0001415889-25-023210.txt"
+  },
+  {
+    "cik": "1795815",
+    "company": "California BanCorp \\ CA",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1795815/0001562180-25-006039.txt"
+  },
+  {
+    "cik": "1798562",
+    "company": "TMC the metals Co Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1798562/0001104659-25-084942.txt"
+  },
+  {
+    "cik": "1801169",
+    "company": "Opendoor Technologies Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1801169/0001801169-25-000078.txt"
+  },
+  {
+    "cik": "1804383",
+    "company": "Innes Tara S.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1804383/0000950170-25-112015.txt"
+  },
+  {
+    "cik": "1804609",
+    "company": "Grindstaff Glenn",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1804609/0001415889-25-023263.txt"
+  },
+  {
+    "cik": "1805013",
+    "company": "McLain William Thomas Jr.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1805013/0001805013-25-000003.txt"
+  },
+  {
+    "cik": "1807269",
+    "company": "RICHARDS MICHAEL L",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1807269/0000093751-25-000543.txt"
+  },
+  {
+    "cik": "1808114",
+    "company": "Lauria Kristen",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1808114/0001104659-25-084947.txt"
+  },
+  {
+    "cik": "1808435",
+    "company": "Plimpton Tara A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1808435/0001225208-25-007539.txt"
+  },
+  {
+    "cik": "1810477",
+    "company": "KING DAVID CHARLES",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1810477/0001810477-25-000004.txt"
+  },
+  {
+    "cik": "1810806",
+    "company": "Unity Software Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1810806/0001680979-25-000005.txt"
+  },
+  {
+    "cik": "1810806",
+    "company": "Unity Software Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1810806/0002042056-25-000006.txt"
+  },
+  {
+    "cik": "1811074",
+    "company": "Texas Pacific Land Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1811074/0001437749-25-027908.txt"
+  },
+  {
+    "cik": "1811248",
+    "company": "Freeman Scott D.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1811248/0000950170-25-112002.txt"
+  },
+  {
+    "cik": "1813452",
+    "company": "Planet 13 Holdings Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1813452/0001437749-25-027970.txt"
+  },
+  {
+    "cik": "1813452",
+    "company": "Planet 13 Holdings Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1813452/0001898647-25-000005.txt"
+  },
+  {
+    "cik": "1817032",
+    "company": "Procope Jonelle",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1817032/0001225208-25-007523.txt"
+  },
+  {
+    "cik": "1818874",
+    "company": "SoFi Technologies, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1818874/0001818874-25-000190.txt"
+  },
+  {
+    "cik": "1818874",
+    "company": "SoFi Technologies, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1818874/0001818874-25-000193.txt"
+  },
+  {
+    "cik": "1819493",
+    "company": "Xos, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819493/0001819493-25-000145.txt"
+  },
+  {
+    "cik": "1819516",
+    "company": "Wheels Up Experience Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819516/0001104659-25-084943.txt"
+  },
+  {
+    "cik": "1819516",
+    "company": "Wheels Up Experience Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819516/0001104659-25-084944.txt"
+  },
+  {
+    "cik": "1819516",
+    "company": "Wheels Up Experience Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819516/0001104659-25-084945.txt"
+  },
+  {
+    "cik": "1819516",
+    "company": "Wheels Up Experience Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819516/0001104659-25-084946.txt"
+  },
+  {
+    "cik": "1819516",
+    "company": "Wheels Up Experience Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819516/0001104659-25-084947.txt"
+  },
+  {
+    "cik": "1819516",
+    "company": "Wheels Up Experience Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819516/0001104659-25-084949.txt"
+  },
+  {
+    "cik": "1819718",
+    "company": "Xie Jian",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819718/0001819718-25-000018.txt"
+  },
+  {
+    "cik": "1819974",
+    "company": "SkyWater Technology, Inc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819974/0001415889-25-023235.txt"
+  },
+  {
+    "cik": "1819989",
+    "company": "Cipher Mining Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1819989/0001062993-25-015041.txt"
+  },
+  {
+    "cik": "1820292",
+    "company": "Schwartz Monica",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1820292/0001531152-25-000109.txt"
+  },
+  {
+    "cik": "1820566",
+    "company": "Inspirato Inc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1820566/0001628280-25-041271.txt"
+  },
+  {
+    "cik": "1822726",
+    "company": "White Aaron M",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1822726/0000950170-25-111956.txt"
+  },
+  {
+    "cik": "1822966",
+    "company": "NUSCALE POWER Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1822966/0001822966-25-000141.txt"
+  },
+  {
+    "cik": "1823094",
+    "company": "BAKKEN SCOTT",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1823094/0001385849-25-000032.txt"
+  },
+  {
+    "cik": "1823608",
+    "company": "Amalgamated Financial Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1823608/0001823608-25-000088.txt"
+  },
+  {
+    "cik": "1823878",
+    "company": "PLAYSTUDIOS, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1823878/0001100555-25-000011.txt"
+  },
+  {
+    "cik": "1824920",
+    "company": "IonQ, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1824920/0000950142-25-002312.txt"
+  },
+  {
+    "cik": "1824920",
+    "company": "IonQ, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1824920/0000950142-25-002313.txt"
+  },
+  {
+    "cik": "1825088",
+    "company": "Dream Finders Homes, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1825088/0000897069-25-001401.txt"
+  },
+  {
+    "cik": "1825323",
+    "company": "Kropotova Alexandra",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1825323/0000950170-25-112047.txt"
+  },
+  {
+    "cik": "1827169",
+    "company": "Ryan Barbara",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1827169/0001641172-25-025868.txt"
+  },
+  {
+    "cik": "1828536",
+    "company": "Energy Vault Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1828536/0001828536-25-000125.txt"
+  },
+  {
+    "cik": "1828536",
+    "company": "Energy Vault Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1828536/0001828536-25-000127.txt"
+  },
+  {
+    "cik": "1828536",
+    "company": "Energy Vault Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1828536/0001828536-25-000129.txt"
+  },
+  {
+    "cik": "1829311",
+    "company": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1829311/0001641172-25-025835.txt"
+  },
+  {
+    "cik": "1829311",
+    "company": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1829311/0001641172-25-025836.txt"
+  },
+  {
+    "cik": "1829311",
+    "company": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1829311/0001641172-25-025837.txt"
+  },
+  {
+    "cik": "1830165",
+    "company": "Scheiwer Mark J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1830165/0001443984-25-000246.txt"
+  },
+  {
+    "cik": "1830679",
+    "company": "Ortega Steven L",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1830679/0001531152-25-000107.txt"
+  },
+  {
+    "cik": "1831631",
+    "company": "loanDepot, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1831631/0001831631-25-000172.txt"
+  },
+  {
+    "cik": "1831840",
+    "company": "SEMrush Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1831840/0001884375-25-000004.txt"
+  },
+  {
+    "cik": "1831868",
+    "company": "SeaStar Medical Holding Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1831868/0001214659-25-013006.txt"
+  },
+  {
+    "cik": "1833214",
+    "company": "SAB Biotherapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1833214/0000950170-25-112043.txt"
+  },
+  {
+    "cik": "1833214",
+    "company": "SAB Biotherapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1833214/0000950170-25-112045.txt"
+  },
+  {
+    "cik": "1833214",
+    "company": "SAB Biotherapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1833214/0000950170-25-112047.txt"
+  },
+  {
+    "cik": "1833214",
+    "company": "SAB Biotherapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1833214/0000950170-25-112056.txt"
+  },
+  {
+    "cik": "1833214",
+    "company": "SAB Biotherapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1833214/0000950170-25-112077.txt"
+  },
+  {
+    "cik": "1835830",
+    "company": "Klaviyo, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1835830/0001470831-25-000156.txt"
+  },
+  {
+    "cik": "1837240",
+    "company": "Symbotic Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1837240/0001628280-25-041311.txt"
+  },
+  {
+    "cik": "1837756",
+    "company": "Aebersold Sarah",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1837756/0001628280-25-041300.txt"
+  },
+  {
+    "cik": "1838805",
+    "company": "Dowd Brian R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1838805/0001838805-25-000003.txt"
+  },
+  {
+    "cik": "1839253",
+    "company": "D'AGOSTINO JOHN J.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1839253/0001193125-25-191470.txt"
+  },
+  {
+    "cik": "1839601",
+    "company": "Innovative Digital Investors Emerging Technology LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1839601/0001641172-25-025835.txt"
+  },
+  {
+    "cik": "1840020",
+    "company": "Bates Jonathan Robert",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1840020/0001641172-25-025836.txt"
+  },
+  {
+    "cik": "1840776",
+    "company": "Hagerty, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1840776/0001124462-25-000013.txt"
+  },
+  {
+    "cik": "1841156",
+    "company": "Paymentus Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1841156/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "1841156",
+    "company": "Paymentus Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1841156/0000950170-25-112100.txt"
+  },
+  {
+    "cik": "1841156",
+    "company": "Paymentus Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1841156/0000950170-25-112103.txt"
+  },
+  {
+    "cik": "1841156",
+    "company": "Paymentus Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1841156/0000950170-25-112105.txt"
+  },
+  {
+    "cik": "1841156",
+    "company": "Paymentus Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1841156/0000950170-25-112107.txt"
+  },
+  {
+    "cik": "1841163",
+    "company": "Zalupski Patrick O.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1841163/0000897069-25-001401.txt"
+  },
+  {
+    "cik": "1841794",
+    "company": "Mat Ishbia",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1841794/0001841794-25-000060.txt"
+  },
+  {
+    "cik": "1842002",
+    "company": "SFS HOLDING CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1842002/0001841794-25-000060.txt"
+  },
+  {
+    "cik": "1842801",
+    "company": "Hughes Claudia",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1842801/0001628280-25-041326.txt"
+  },
+  {
+    "cik": "1844012",
+    "company": "Silcox Frank Charles",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1844012/0000897069-25-001397.txt"
+  },
+  {
+    "cik": "1844921",
+    "company": "Energy Capital Partners GP IV, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1844921/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "1845088",
+    "company": "York James R.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1845088/0001415889-25-023224.txt"
+  },
+  {
+    "cik": "1845291",
+    "company": "Energy Capital Partners IV, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1845291/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "1846654",
+    "company": "Mercier Laurent",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1846654/0001024305-25-000037.txt"
+  },
+  {
+    "cik": "1849127",
+    "company": "Searby Sean",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1849127/0001823608-25-000088.txt"
+  },
+  {
+    "cik": "1849221",
+    "company": "Perfect Moment Ltd.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1849221/0001213900-25-081904.txt"
+  },
+  {
+    "cik": "1849615",
+    "company": "Stanton Marshall S.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1849615/0001849615-25-000003.txt"
+  },
+  {
+    "cik": "1849709",
+    "company": "Inukonda Ravi",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1849709/0001415889-25-023210.txt"
+  },
+  {
+    "cik": "1853529",
+    "company": "Russell Alan J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1853529/0001853529-25-000003.txt"
+  },
+  {
+    "cik": "1853825",
+    "company": "THUMZUP MEDIA Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1853825/0001641172-25-025762.txt"
+  },
+  {
+    "cik": "1855616",
+    "company": "Morrell Martha",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1855616/0001415889-25-023213.txt"
+  },
+  {
+    "cik": "1856369",
+    "company": "Gibson Christopher",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1856369/0001601830-25-000136.txt"
+  },
+  {
+    "cik": "1857109",
+    "company": "Lee-Sepsick Kathy",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1857109/0001140361-25-033197.txt"
+  },
+  {
+    "cik": "1857392",
+    "company": "CMI Oxbow Partners, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1857392/0001415889-25-023235.txt"
+  },
+  {
+    "cik": "1857514",
+    "company": "Oxbow Industries, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1857514/0001415889-25-023235.txt"
+  },
+  {
+    "cik": "1859381",
+    "company": "Messina Rebecca",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1859381/0001641172-25-025867.txt"
+  },
+  {
+    "cik": "1863374",
+    "company": "Klein Jason",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1863374/0000950170-25-112100.txt"
+  },
+  {
+    "cik": "1863377",
+    "company": "Malinowski Adam",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1863377/0000950170-25-112103.txt"
+  },
+  {
+    "cik": "1863461",
+    "company": "Accel-KKR Members Fund, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1863461/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "1863465",
+    "company": "Accel-KKR Holdings GP, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1863465/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "1866289",
+    "company": "Neufeld Alissa",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1866289/0001628280-25-041349.txt"
+  },
+  {
+    "cik": "1867488",
+    "company": "Radhakrishna Shrisha",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1867488/0001801169-25-000078.txt"
+  },
+  {
+    "cik": "1869105",
+    "company": "BridgeBio Oncology Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869105/0000950170-25-111986.txt"
+  },
+  {
+    "cik": "1869105",
+    "company": "BridgeBio Oncology Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869105/0000950170-25-111992.txt"
+  },
+  {
+    "cik": "1869105",
+    "company": "BridgeBio Oncology Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869105/0000950170-25-111997.txt"
+  },
+  {
+    "cik": "1869105",
+    "company": "BridgeBio Oncology Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869105/0000950170-25-112003.txt"
+  },
+  {
+    "cik": "1869105",
+    "company": "BridgeBio Oncology Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869105/0000950170-25-112008.txt"
+  },
+  {
+    "cik": "1869105",
+    "company": "BridgeBio Oncology Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869105/0000950170-25-112016.txt"
+  },
+  {
+    "cik": "1869105",
+    "company": "BridgeBio Oncology Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869105/0000950170-25-112020.txt"
+  },
+  {
+    "cik": "1869194",
+    "company": "Williams Laura A",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869194/0001628280-25-041339.txt"
+  },
+  {
+    "cik": "1869198",
+    "company": "Life Time Group Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869198/0001415889-25-023230.txt"
+  },
+  {
+    "cik": "1869669",
+    "company": "Skaruppa Matthew",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869669/0001562088-25-000198.txt"
+  },
+  {
+    "cik": "1869758",
+    "company": "Chen Stephen C.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1869758/0001562088-25-000199.txt"
+  },
+  {
+    "cik": "1872194",
+    "company": "Kwon David",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1872194/0001225208-25-007536.txt"
+  },
+  {
+    "cik": "1873923",
+    "company": "Orion Properties Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1873923/0001873923-25-000121.txt"
+  },
+  {
+    "cik": "1874198",
+    "company": "O'Sullivan Anthony",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1874198/0001104659-25-084942.txt"
+  },
+  {
+    "cik": "1874315",
+    "company": "Satellogic Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1874315/0001897580-25-000004.txt"
+  },
+  {
+    "cik": "1874867",
+    "company": "Mahajan Manmohan",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1874867/0000950170-25-111923.txt"
+  },
+  {
+    "cik": "1876474",
+    "company": "MOW RAYMOND",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1876474/0001641172-25-025837.txt"
+  },
+  {
+    "cik": "1876791",
+    "company": "Marino Allison E.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1876791/0000950170-25-112024.txt"
+  },
+  {
+    "cik": "1877939",
+    "company": "Castellum, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1877939/0001310272-25-000015.txt"
+  },
+  {
+    "cik": "1879464",
+    "company": "Emerald Green Trust",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1879464/0001819493-25-000145.txt"
+  },
+  {
+    "cik": "1880284",
+    "company": "Tomey Alex",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1880284/0001628280-25-041334.txt"
+  },
+  {
+    "cik": "1881388",
+    "company": "Hill City Holdings, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1881388/0001641172-25-025809.txt"
+  },
+  {
+    "cik": "1881504",
+    "company": "Mehra Uneek",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1881504/0000950170-25-111986.txt"
+  },
+  {
+    "cik": "1881949",
+    "company": "Longhito Christopher",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1881949/0001628280-25-041328.txt"
+  },
+  {
+    "cik": "1883085",
+    "company": "Pagaya Technologies Ltd.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1883085/0001883085-25-000174.txt"
+  },
+  {
+    "cik": "1884062",
+    "company": "Javaheri Parham",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1884062/0001415889-25-023230.txt"
+  },
+  {
+    "cik": "1884355",
+    "company": "Crockett John R III",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1884355/0000950170-25-111949.txt"
+  },
+  {
+    "cik": "1884375",
+    "company": "Warden Andrew",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1884375/0001884375-25-000004.txt"
+  },
+  {
+    "cik": "1884407",
+    "company": "Bitfury Top HoldCo B.V.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1884407/0001062993-25-015041.txt"
+  },
+  {
+    "cik": "1887811",
+    "company": "Vavilovs Valerijs",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1887811/0001062993-25-015041.txt"
+  },
+  {
+    "cik": "1887845",
+    "company": "V3 Holding Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1887845/0001062993-25-015041.txt"
+  },
+  {
+    "cik": "1887853",
+    "company": "Bitfury Holding B.V.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1887853/0001062993-25-015041.txt"
+  },
+  {
+    "cik": "1887872",
+    "company": "Bitfury Group Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1887872/0001062993-25-015041.txt"
+  },
+  {
+    "cik": "1889123",
+    "company": "Fold Holdings, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1889123/0000950170-25-111952.txt"
+  },
+  {
+    "cik": "1889712",
+    "company": "Sullivan Eddie Joe",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1889712/0000950170-25-112043.txt"
+  },
+  {
+    "cik": "1889981",
+    "company": "Bausch Christoph Lawrence",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1889981/0000950170-25-112045.txt"
+  },
+  {
+    "cik": "1890799",
+    "company": "ADINA STORCH",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1890799/0001628280-25-041332.txt"
+  },
+  {
+    "cik": "1891462",
+    "company": "Aure Carl",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1891462/0001628280-25-041345.txt"
+  },
+  {
+    "cik": "1892616",
+    "company": "Wichterman Troy",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1892616/0001628280-25-041301.txt"
+  },
+  {
+    "cik": "1894252",
+    "company": "Young Bracebridge H Jr",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1894252/0000950170-25-111952.txt"
+  },
+  {
+    "cik": "1897580",
+    "company": "Kargieman Emiliano",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1897580/0001897580-25-000004.txt"
+  },
+  {
+    "cik": "1898647",
+    "company": "Wren Chris",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1898647/0001898647-25-000005.txt"
+  },
+  {
+    "cik": "1898769",
+    "company": "Piconi Robert",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1898769/0001828536-25-000129.txt"
+  },
+  {
+    "cik": "1898970",
+    "company": "Groesbeck Robert",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1898970/0001437749-25-027970.txt"
+  },
+  {
+    "cik": "1907056",
+    "company": "Okupe Oluyemi",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1907056/0001773751-25-000285.txt"
+  },
+  {
+    "cik": "1913838",
+    "company": "VWF Bancorp, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1913838/0001062993-25-015031.txt"
+  },
+  {
+    "cik": "1914241",
+    "company": "Perez-Tenessa Alejandro",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1914241/0001914241-25-000005.txt"
+  },
+  {
+    "cik": "1914249",
+    "company": "WATSON CHARLES L.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1914249/0000950170-25-112093.txt"
+  },
+  {
+    "cik": "1915960",
+    "company": "Eddy Shane G",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1915960/0001225208-25-007541.txt"
+  },
+  {
+    "cik": "1918102",
+    "company": "Surfside Acquisition Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1918102/0001213900-25-081956.txt"
+  },
+  {
+    "cik": "1918102",
+    "company": "Surfside Acquisition Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1918102/0001213900-25-081957.txt"
+  },
+  {
+    "cik": "1919369",
+    "company": "VISTA CREDIT STRATEGIC LENDING CORP.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1919369/0000950170-25-111961.txt"
+  },
+  {
+    "cik": "1919369",
+    "company": "VISTA CREDIT STRATEGIC LENDING CORP.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1919369/0001062993-25-015064.txt"
+  },
+  {
+    "cik": "1920453",
+    "company": "Fidelity Private Credit Fund",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1920453/0000950170-25-111869.txt"
+  },
+  {
+    "cik": "1922054",
+    "company": "Hamady Robert Ramsey",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1922054/0001822966-25-000141.txt"
+  },
+  {
+    "cik": "1923438",
+    "company": "Ruemler Timothy James",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1923438/0001641172-25-025871.txt"
+  },
+  {
+    "cik": "1933011",
+    "company": "Hochman Kevin",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1933011/0000950170-25-111958.txt"
+  },
+  {
+    "cik": "1933232",
+    "company": "Burke Russell John",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1933232/0001581760-25-000197.txt"
+  },
+  {
+    "cik": "1933703",
+    "company": "Strassman Hunter",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1933703/0001104659-25-084685.txt"
+  },
+  {
+    "cik": "1936224",
+    "company": "SURF AIR MOBILITY INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1936224/0001193125-25-191470.txt"
+  },
+  {
+    "cik": "1938042",
+    "company": "Cunningham Kristen",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1938042/0001628280-25-041346.txt"
+  },
+  {
+    "cik": "1940924",
+    "company": "Alagoz Halide",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1940924/0000950142-25-002309.txt"
+  },
+  {
+    "cik": "1940942",
+    "company": "Hendren George T",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1940942/0001628280-25-041287.txt"
+  },
+  {
+    "cik": "1943192",
+    "company": "Cline Christopher R.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1943192/0001415889-25-023209.txt"
+  },
+  {
+    "cik": "1944831",
+    "company": "Willow Tree Capital Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1944831/0000950170-25-111832.txt"
+  },
+  {
+    "cik": "1945330",
+    "company": "Jaenicke Benjamin W",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1945330/0001945330-25-000004.txt"
+  },
+  {
+    "cik": "1945698",
+    "company": "PAYNE SHAWN P",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1945698/0000866273-25-000046.txt"
+  },
+  {
+    "cik": "1949026",
+    "company": "Decheng Capital Global Healthcare Fund (Master), LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1949026/0001415889-25-023258.txt"
+  },
+  {
+    "cik": "1949027",
+    "company": "Decheng Capital Global Healthcare GP, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1949027/0001415889-25-023258.txt"
+  },
+  {
+    "cik": "1956656",
+    "company": "Louissaint Obed D.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1956656/0000950170-25-111944.txt"
+  },
+  {
+    "cik": "1956744",
+    "company": "Tron Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1956744/0001641172-25-025808.txt"
+  },
+  {
+    "cik": "1960786",
+    "company": "Thorsen Wayne",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1960786/0001225208-25-007537.txt"
+  },
+  {
+    "cik": "1963685",
+    "company": "RICHTECH ROBOTICS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1963685/0001213900-25-081570.txt"
+  },
+  {
+    "cik": "1964003",
+    "company": "Boyster Julie",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1964003/0001628280-25-041348.txt"
+  },
+  {
+    "cik": "1967496",
+    "company": "O'Brien Linda",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1967496/0001628280-25-041288.txt"
+  },
+  {
+    "cik": "1967500",
+    "company": "Logan Franklin V.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1967500/0000950170-25-111989.txt"
+  },
+  {
+    "cik": "1967669",
+    "company": "Ben Yong",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1967669/0000950170-25-111997.txt"
+  },
+  {
+    "cik": "1967906",
+    "company": "Briffa Mark",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1967906/0001104659-25-084943.txt"
+  },
+  {
+    "cik": "1970614",
+    "company": "Schot Abraham",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1970614/0001058290-25-000297.txt"
+  },
+  {
+    "cik": "1975408",
+    "company": "Gates Richard P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1975408/0000950170-25-111906.txt"
+  },
+  {
+    "cik": "1979642",
+    "company": "Godsman David",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1979642/0001104659-25-084944.txt"
+  },
+  {
+    "cik": "1982644",
+    "company": "Farrell Robert P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1982644/0000950170-25-111969.txt"
+  },
+  {
+    "cik": "1984138",
+    "company": "Taylor John R.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1984138/0001984138-25-000003.txt"
+  },
+  {
+    "cik": "1987188",
+    "company": "Kelliher Mike",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1987188/0001628280-25-041338.txt"
+  },
+  {
+    "cik": "1987929",
+    "company": "Heckman Todd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1987929/0000950170-25-111919.txt"
+  },
+  {
+    "cik": "1990354",
+    "company": "Waystar Holding Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1990354/0001998251-25-000006.txt"
+  },
+  {
+    "cik": "1991099",
+    "company": "Bialecki Andrew",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1991099/0001470831-25-000156.txt"
+  },
+  {
+    "cik": "1991888",
+    "company": "MONTALBANO DOUGLAS J",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1991888/0000866273-25-000047.txt"
+  },
+  {
+    "cik": "1995705",
+    "company": "Moak Donald Lee",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1995705/0001104659-25-084949.txt"
+  },
+  {
+    "cik": "1995807",
+    "company": "LandBridge Co LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1995807/0000950170-25-112091.txt"
+  },
+  {
+    "cik": "1995807",
+    "company": "LandBridge Co LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1995807/0000950170-25-112093.txt"
+  },
+  {
+    "cik": "1995807",
+    "company": "LandBridge Co LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1995807/0000950170-25-112096.txt"
+  },
+  {
+    "cik": "1995807",
+    "company": "LandBridge Co LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1995807/0000950170-25-112101.txt"
+  },
+  {
+    "cik": "1996751",
+    "company": "Inteligo Group Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1996751/0000950170-25-111961.txt"
+  },
+  {
+    "cik": "1997289",
+    "company": "Inteligo Bank Ltd.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1997289/0000950170-25-111961.txt"
+  },
+  {
+    "cik": "1998251",
+    "company": "Miller Melissa F. (Missy)",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/1998251/0001998251-25-000006.txt"
+  },
+  {
+    "cik": "2000274",
+    "company": "Zheng Phil",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2000274/0001213900-25-081570.txt"
+  },
+  {
+    "cik": "2007448",
+    "company": "Clerc Alexandre",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2007448/0001562180-25-006032.txt"
+  },
+  {
+    "cik": "2009228",
+    "company": "Gottschalk Max",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2009228/0001213900-25-081904.txt"
+  },
+  {
+    "cik": "2010547",
+    "company": "Fabbri Beth Amber L.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2010547/0000950170-25-111924.txt"
+  },
+  {
+    "cik": "2010869",
+    "company": "Holtz David L",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2010869/0001104659-25-084945.txt"
+  },
+  {
+    "cik": "2012714",
+    "company": "Gannon Robert T.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2012714/0000950170-25-111869.txt"
+  },
+  {
+    "cik": "2016144",
+    "company": "Violette Shelia M.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2016144/0001193125-25-191447.txt"
+  },
+  {
+    "cik": "2017129",
+    "company": "Kedzior Brian Joseph",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2017129/0001104659-25-084946.txt"
+  },
+  {
+    "cik": "2017441",
+    "company": "Langowksi Mary",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2017441/0000950170-25-111917.txt"
+  },
+  {
+    "cik": "2022872",
+    "company": "Johnson Cole Wayne",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2022872/0001641172-25-025848.txt"
+  },
+  {
+    "cik": "2024218",
+    "company": "Summit Midstream Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2024218/0001213900-25-082006.txt"
+  },
+  {
+    "cik": "2025646",
+    "company": "MUDGE FREDERICK N",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2025646/0000080420-25-000109.txt"
+  },
+  {
+    "cik": "2028388",
+    "company": "Harrison David Benjamin",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2028388/0001565687-25-000064.txt"
+  },
+  {
+    "cik": "2030037",
+    "company": "Gilson Jean-Marc",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2030037/0002030037-25-000006.txt"
+  },
+  {
+    "cik": "2032049",
+    "company": "To Lucy",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2032049/0000950170-25-112056.txt"
+  },
+  {
+    "cik": "2032452",
+    "company": "ECP Fiber Holdings GP, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2032452/0001641172-25-025809.txt"
+  },
+  {
+    "cik": "2032495",
+    "company": "Hill City Holdings GP, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2032495/0001641172-25-025809.txt"
+  },
+  {
+    "cik": "2032499",
+    "company": "Energy Capital Partners IV-B (Hill City IP), LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2032499/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "2032502",
+    "company": "ECP Fiber Holdings, LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2032502/0001641172-25-025809.txt"
+  },
+  {
+    "cik": "2032597",
+    "company": "AKKR STRATEGIC CAPITAL LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2032597/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "2033871",
+    "company": "Yerdessov Azamat",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2033871/0000929638-25-003281.txt"
+  },
+  {
+    "cik": "2034119",
+    "company": "ARMSTRONG LISA",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2034119/0001628280-25-041318.txt"
+  },
+  {
+    "cik": "2036042",
+    "company": "Sionna Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2036042/0002036042-25-000050.txt"
+  },
+  {
+    "cik": "2036042",
+    "company": "Sionna Therapeutics, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2036042/0002036042-25-000051.txt"
+  },
+  {
+    "cik": "2036682",
+    "company": "Nicolas Andrea Liria",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2036682/0000950170-25-112091.txt"
+  },
+  {
+    "cik": "2041578",
+    "company": "Stock James L",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2041578/0001641172-25-025850.txt"
+  },
+  {
+    "cik": "2041610",
+    "company": "Paramount Skydance Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2041610/0001225208-25-007538.txt"
+  },
+  {
+    "cik": "2042056",
+    "company": "Blum Alexander",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2042056/0002042056-25-000006.txt"
+  },
+  {
+    "cik": "2045908",
+    "company": "Connect Midstream, LLC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2045908/0001213900-25-082006.txt"
+  },
+  {
+    "cik": "2047091",
+    "company": "AKKR SC GPI HoldCo LP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2047091/0000950170-25-112097.txt"
+  },
+  {
+    "cik": "2047541",
+    "company": "Werner Sean",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2047541/0001628280-25-041302.txt"
+  },
+  {
+    "cik": "2050085",
+    "company": "Mittal Vikas",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2050085/0001829126-25-006847.txt"
+  },
+  {
+    "cik": "2050267",
+    "company": "Sauer-Petersen Torsten",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2050267/0000950170-25-111926.txt"
+  },
+  {
+    "cik": "2050291",
+    "company": "Ali Samir H",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2050291/0001193125-25-191161.txt"
+  },
+  {
+    "cik": "2050294",
+    "company": "Creed Grant R",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2050294/0001193125-25-191104.txt"
+  },
+  {
+    "cik": "2057088",
+    "company": "Tregillis Cynthia L",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2057088/0001266824-25-000179.txt"
+  },
+  {
+    "cik": "2057091",
+    "company": "Davis Brian Scott",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2057091/0001266824-25-000174.txt"
+  },
+  {
+    "cik": "2057093",
+    "company": "Gubbi Vidyadhara K",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2057093/0001266824-25-000175.txt"
+  },
+  {
+    "cik": "2058038",
+    "company": "Agrawal Nitin",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2058038/0001415889-25-023220.txt"
+  },
+  {
+    "cik": "2058103",
+    "company": "McBee Brannin",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2058103/0001415889-25-023219.txt"
+  },
+  {
+    "cik": "2058152",
+    "company": "Beltran Pedro",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2058152/0000950170-25-112003.txt"
+  },
+  {
+    "cik": "2058758",
+    "company": "Avidia Bancorp, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2058758/0001437749-25-027926.txt"
+  },
+  {
+    "cik": "2059396",
+    "company": "Shihab Ahmed Mohammed",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2059396/0001266824-25-000177.txt"
+  },
+  {
+    "cik": "2063732",
+    "company": "Patton Gregory Scott",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2063732/0001140361-25-033186.txt"
+  },
+  {
+    "cik": "2066067",
+    "company": "Orielle Acquisition Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2066067/0001213900-25-081958.txt"
+  },
+  {
+    "cik": "2066067",
+    "company": "Orielle Acquisition Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2066067/0001213900-25-081959.txt"
+  },
+  {
+    "cik": "2068453",
+    "company": "CSLM Acquisition Sponsor II, Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2068453/0001829126-25-006845.txt"
+  },
+  {
+    "cik": "2068454",
+    "company": "CSLM Digital Asset Acquisition Corp III, Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2068454/0001829126-25-006844.txt"
+  },
+  {
+    "cik": "2068454",
+    "company": "CSLM Digital Asset Acquisition Corp III, Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2068454/0001829126-25-006845.txt"
+  },
+  {
+    "cik": "2068454",
+    "company": "CSLM Digital Asset Acquisition Corp III, Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2068454/0001829126-25-006846.txt"
+  },
+  {
+    "cik": "2068454",
+    "company": "CSLM Digital Asset Acquisition Corp III, Ltd",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2068454/0001829126-25-006847.txt"
+  },
+  {
+    "cik": "2071126",
+    "company": "Thomson Roberta K",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2071126/0000046080-25-000145.txt"
+  },
+  {
+    "cik": "2071542",
+    "company": "Custer Kenneth L.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2071542/0000059478-25-000236.txt"
+  },
+  {
+    "cik": "2072167",
+    "company": "Panda Alex Joseph",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2072167/0002072167-25-000012.txt"
+  },
+  {
+    "cik": "2072402",
+    "company": "Quinlan Peter Sebastian",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2072402/0001062993-25-015031.txt"
+  },
+  {
+    "cik": "2075433",
+    "company": "Westenburg Kevin Camerer",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2075433/0001079973-25-001396.txt"
+  },
+  {
+    "cik": "2077951",
+    "company": "Nelson Jonathan Michael",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2077951/0001437749-25-027926.txt"
+  },
+  {
+    "cik": "2078336",
+    "company": "Nonghyup Bank as trustee of DBAM Vista Credit Investment Trust No. 2",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2078336/0001062993-25-015064.txt"
+  },
+  {
+    "cik": "2080477",
+    "company": "Gallagher Thomas P.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2080477/0002080477-25-000009.txt"
+  },
+  {
+    "cik": "2080506",
+    "company": "Brown Shelly",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2080506/0002080506-25-000002.txt"
+  },
+  {
+    "cik": "2083759",
+    "company": "Spytek Joseph Anthony",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2083759/0001062993-25-015042.txt"
+  },
+  {
+    "cik": "2186",
+    "company": "BK Technologies Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/2186/0001437749-25-027945.txt"
+  },
+  {
+    "cik": "29002",
+    "company": "DIODES INC /DEL/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/29002/0000950170-25-112042.txt"
+  },
+  {
+    "cik": "29002",
+    "company": "DIODES INC /DEL/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/29002/0000950170-25-112051.txt"
+  },
+  {
+    "cik": "29534",
+    "company": "DOLLAR GENERAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/29534/0001062993-25-015051.txt"
+  },
+  {
+    "cik": "310354",
+    "company": "STANDEX INTERNATIONAL CORP/DE/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/310354/0001127602-25-021017.txt"
+  },
+  {
+    "cik": "316709",
+    "company": "SCHWAB CHARLES CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/316709/0000923738-25-000033.txt"
+  },
+  {
+    "cik": "31791",
+    "company": "REVVITY, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/31791/0001193125-25-191227.txt"
+  },
+  {
+    "cik": "354963",
+    "company": "SHENANDOAH TELECOMMUNICATIONS CO/VA/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/354963/0001641172-25-025809.txt"
+  },
+  {
+    "cik": "354963",
+    "company": "SHENANDOAH TELECOMMUNICATIONS CO/VA/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/354963/0001641172-25-025810.txt"
+  },
+  {
+    "cik": "36270",
+    "company": "M&T BANK CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/36270/0001984138-25-000003.txt"
+  },
+  {
+    "cik": "46080",
+    "company": "HASBRO, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/46080/0000046080-25-000145.txt"
+  },
+  {
+    "cik": "52234",
+    "company": "WINMILL & CO. INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/52234/0001031235-25-000022.txt"
+  },
+  {
+    "cik": "55067",
+    "company": "KELLANOVA",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/55067/0000950170-25-112084.txt"
+  },
+  {
+    "cik": "59478",
+    "company": "ELI LILLY & Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/59478/0000059478-25-000234.txt"
+  },
+  {
+    "cik": "59478",
+    "company": "ELI LILLY & Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/59478/0000059478-25-000236.txt"
+  },
+  {
+    "cik": "6281",
+    "company": "ANALOG DEVICES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/6281/0001201872-25-000005.txt"
+  },
+  {
+    "cik": "700841",
+    "company": "RCM TECHNOLOGIES, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/700841/0001437749-25-027964.txt"
+  },
+  {
+    "cik": "700841",
+    "company": "RCM TECHNOLOGIES, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/700841/0001437749-25-027967.txt"
+  },
+  {
+    "cik": "703351",
+    "company": "BRINKER INTERNATIONAL, INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/703351/0000950170-25-111956.txt"
+  },
+  {
+    "cik": "703351",
+    "company": "BRINKER INTERNATIONAL, INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/703351/0000950170-25-111958.txt"
+  },
+  {
+    "cik": "715787",
+    "company": "INTERFACE INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/715787/0001562180-25-006031.txt"
+  },
+  {
+    "cik": "717538",
+    "company": "ARROW FINANCIAL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/717538/0001577827-25-000007.txt"
+  },
+  {
+    "cik": "723188",
+    "company": "COMMUNITY FINANCIAL SYSTEM, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/723188/0001127602-25-021013.txt"
+  },
+  {
+    "cik": "73756",
+    "company": "OCEANEERING INTERNATIONAL INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/73756/0000073756-25-000168.txt"
+  },
+  {
+    "cik": "764038",
+    "company": "SouthState Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/764038/0001562180-25-006033.txt"
+  },
+  {
+    "cik": "764401",
+    "company": "INSTEEL INDUSTRIES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/764401/0001415889-25-023224.txt"
+  },
+  {
+    "cik": "773840",
+    "company": "HONEYWELL INTERNATIONAL INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/773840/0001679130-25-000004.txt"
+  },
+  {
+    "cik": "784199",
+    "company": "ARTIVION, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/784199/0001849615-25-000003.txt"
+  },
+  {
+    "cik": "794170",
+    "company": "Toll Brothers, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/794170/0000794170-25-000068.txt"
+  },
+  {
+    "cik": "800457",
+    "company": "DONEGAL GROUP INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/800457/0000935596-25-000004.txt"
+  },
+  {
+    "cik": "800457",
+    "company": "DONEGAL GROUP INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/800457/0001810477-25-000004.txt"
+  },
+  {
+    "cik": "80420",
+    "company": "POWELL INDUSTRIES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/80420/0000080420-25-000109.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041272.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041273.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041275.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041276.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041277.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041278.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041280.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041288.txt"
+  },
+  {
+    "cik": "8063",
+    "company": "ASTRONICS CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8063/0001628280-25-041289.txt"
+  },
+  {
+    "cik": "814585",
+    "company": "MBIA INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/814585/0000814585-25-000031.txt"
+  },
+  {
+    "cik": "825542",
+    "company": "SCOTTS MIRACLE-GRO CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/825542/0001443984-25-000244.txt"
+  },
+  {
+    "cik": "825542",
+    "company": "SCOTTS MIRACLE-GRO CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/825542/0001443984-25-000245.txt"
+  },
+  {
+    "cik": "825542",
+    "company": "SCOTTS MIRACLE-GRO CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/825542/0001443984-25-000246.txt"
+  },
+  {
+    "cik": "825542",
+    "company": "SCOTTS MIRACLE-GRO CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/825542/0001443984-25-000247.txt"
+  },
+  {
+    "cik": "830616",
+    "company": "SCI Engineered Materials, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/830616/0001415889-25-023199.txt"
+  },
+  {
+    "cik": "834365",
+    "company": "BIOLIFE SOLUTIONS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/834365/0001628280-25-041299.txt"
+  },
+  {
+    "cik": "834365",
+    "company": "BIOLIFE SOLUTIONS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/834365/0001628280-25-041300.txt"
+  },
+  {
+    "cik": "834365",
+    "company": "BIOLIFE SOLUTIONS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/834365/0001628280-25-041301.txt"
+  },
+  {
+    "cik": "834365",
+    "company": "BIOLIFE SOLUTIONS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/834365/0001628280-25-041302.txt"
+  },
+  {
+    "cik": "834365",
+    "company": "BIOLIFE SOLUTIONS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/834365/0001628280-25-041303.txt"
+  },
+  {
+    "cik": "834365",
+    "company": "BIOLIFE SOLUTIONS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/834365/0001628280-25-041304.txt"
+  },
+  {
+    "cik": "837465",
+    "company": "Topgolf Callaway Brands Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/837465/0000837465-25-000080.txt"
+  },
+  {
+    "cik": "837465",
+    "company": "Topgolf Callaway Brands Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/837465/0000837465-25-000081.txt"
+  },
+  {
+    "cik": "837465",
+    "company": "Topgolf Callaway Brands Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/837465/0000837465-25-000082.txt"
+  },
+  {
+    "cik": "837465",
+    "company": "Topgolf Callaway Brands Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/837465/0000837465-25-000083.txt"
+  },
+  {
+    "cik": "837465",
+    "company": "Topgolf Callaway Brands Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/837465/0000837465-25-000084.txt"
+  },
+  {
+    "cik": "837465",
+    "company": "Topgolf Callaway Brands Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/837465/0000837465-25-000085.txt"
+  },
+  {
+    "cik": "845877",
+    "company": "FEDERAL AGRICULTURAL MORTGAGE CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/845877/0000845877-25-000226.txt"
+  },
+  {
+    "cik": "845877",
+    "company": "FEDERAL AGRICULTURAL MORTGAGE CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/845877/0000845877-25-000227.txt"
+  },
+  {
+    "cik": "845877",
+    "company": "FEDERAL AGRICULTURAL MORTGAGE CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/845877/0000845877-25-000228.txt"
+  },
+  {
+    "cik": "849146",
+    "company": "Lifevantage Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/849146/0001628280-25-041345.txt"
+  },
+  {
+    "cik": "849146",
+    "company": "Lifevantage Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/849146/0001628280-25-041346.txt"
+  },
+  {
+    "cik": "849146",
+    "company": "Lifevantage Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/849146/0001628280-25-041347.txt"
+  },
+  {
+    "cik": "849146",
+    "company": "Lifevantage Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/849146/0001628280-25-041348.txt"
+  },
+  {
+    "cik": "849146",
+    "company": "Lifevantage Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/849146/0001628280-25-041349.txt"
+  },
+  {
+    "cik": "861459",
+    "company": "GRANITE CONSTRUCTION INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/861459/0001195724-25-000008.txt"
+  },
+  {
+    "cik": "861459",
+    "company": "GRANITE CONSTRUCTION INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/861459/0001838805-25-000003.txt"
+  },
+  {
+    "cik": "864749",
+    "company": "TRIMBLE INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/864749/0000864749-25-000258.txt"
+  },
+  {
+    "cik": "866273",
+    "company": "MATRIX SERVICE CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/866273/0000866273-25-000044.txt"
+  },
+  {
+    "cik": "866273",
+    "company": "MATRIX SERVICE CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/866273/0000866273-25-000045.txt"
+  },
+  {
+    "cik": "866273",
+    "company": "MATRIX SERVICE CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/866273/0000866273-25-000046.txt"
+  },
+  {
+    "cik": "866273",
+    "company": "MATRIX SERVICE CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/866273/0000866273-25-000047.txt"
+  },
+  {
+    "cik": "866273",
+    "company": "MATRIX SERVICE CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/866273/0000866273-25-000048.txt"
+  },
+  {
+    "cik": "866273",
+    "company": "MATRIX SERVICE CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/866273/0000866273-25-000049.txt"
+  },
+  {
+    "cik": "8670",
+    "company": "AUTOMATIC DATA PROCESSING INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/8670/0001225208-25-007536.txt"
+  },
+  {
+    "cik": "874866",
+    "company": "CORVEL CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/874866/0001754499-25-000023.txt"
+  },
+  {
+    "cik": "88000",
+    "company": "Horizon Kinetics Holding Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/88000/0001437749-25-027914.txt"
+  },
+  {
+    "cik": "88000",
+    "company": "Horizon Kinetics Holding Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/88000/0001437749-25-027924.txt"
+  },
+  {
+    "cik": "882184",
+    "company": "HORTON D R INC /DE/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/882184/0001062993-25-015040.txt"
+  },
+  {
+    "cik": "885275",
+    "company": "WILSON BANK HOLDING CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/885275/0002071271-25-000005.txt"
+  },
+  {
+    "cik": "886346",
+    "company": "KADANT INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/886346/0001243393-25-000003.txt"
+  },
+  {
+    "cik": "887733",
+    "company": "CENTRAL GARDEN & PET CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/887733/0000950170-25-111980.txt"
+  },
+  {
+    "cik": "888491",
+    "company": "OMEGA HEALTHCARE INVESTORS INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/888491/0001415889-25-023214.txt"
+  },
+  {
+    "cik": "888981",
+    "company": "NOCOPI TECHNOLOGIES INC/MD/",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/888981/0001079973-25-001396.txt"
+  },
+  {
+    "cik": "88948",
+    "company": "Seneca Foods Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/88948/0001437749-25-027948.txt"
+  },
+  {
+    "cik": "891103",
+    "company": "Match Group, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/891103/0000891103-25-000138.txt"
+  },
+  {
+    "cik": "895456",
+    "company": "ROCKY BRANDS, INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/895456/0001225208-25-007542.txt"
+  },
+  {
+    "cik": "906163",
+    "company": "NVR INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/906163/0000906163-25-000102.txt"
+  },
+  {
+    "cik": "908315",
+    "company": "WINMARK CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908315/0001415889-25-023218.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007517.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007519.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007520.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007522.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007523.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007524.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007526.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007529.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007531.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007532.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007533.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007535.txt"
+  },
+  {
+    "cik": "908937",
+    "company": "SIRIUS XM HOLDINGS INC.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/908937/0001225208-25-007537.txt"
+  },
+  {
+    "cik": "910612",
+    "company": "CBL & ASSOCIATES PROPERTIES INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/910612/0001945330-25-000004.txt"
+  },
+  {
+    "cik": "914208",
+    "company": "Invesco Ltd.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/914208/0001674244-25-000005.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001023582-25-000004.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001243982-25-000007.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001364708-25-000004.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001452301-25-000006.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001536512-25-000003.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001544184-25-000003.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001571482-25-000003.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001595845-25-000003.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001660951-25-000004.txt"
+  },
+  {
+    "cik": "915389",
+    "company": "EASTMAN CHEMICAL CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/915389/0001805013-25-000003.txt"
+  },
+  {
+    "cik": "919567",
+    "company": "RENN Fund, Inc.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/919567/0001437749-25-027912.txt"
+  },
+  {
+    "cik": "922224",
+    "company": "PPL Corp",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/922224/0000950170-25-111949.txt"
+  },
+  {
+    "cik": "923738",
+    "company": "Schwab Charles R.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/923738/0000923738-25-000033.txt"
+  },
+  {
+    "cik": "923796",
+    "company": "GEO GROUP INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/923796/0000950170-25-111955.txt"
+  },
+  {
+    "cik": "924805",
+    "company": "Freedom Holding Corp.",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/924805/0000929638-25-003281.txt"
+  },
+  {
+    "cik": "929008",
+    "company": "WESCO INTERNATIONAL INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/929008/0000950170-25-111994.txt"
+  },
+  {
+    "cik": "929008",
+    "company": "WESCO INTERNATIONAL INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/929008/0000950170-25-112009.txt"
+  },
+  {
+    "cik": "929008",
+    "company": "WESCO INTERNATIONAL INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/929008/0000950170-25-112018.txt"
+  },
+  {
+    "cik": "929008",
+    "company": "WESCO INTERNATIONAL INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/929008/0000950170-25-112019.txt"
+  },
+  {
+    "cik": "929008",
+    "company": "WESCO INTERNATIONAL INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/929008/0000950170-25-112027.txt"
+  },
+  {
+    "cik": "935596",
+    "company": "DONEGAL MUTUAL INSURANCE CO",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/935596/0000935596-25-000004.txt"
+  },
+  {
+    "cik": "936940",
+    "company": "HENRY EMIL W JR",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/936940/0000950170-25-112010.txt"
+  },
+  {
+    "cik": "93751",
+    "company": "STATE STREET CORP",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/93751/0000093751-25-000543.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041318.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041320.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041322.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041324.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041326.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041328.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041330.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041332.txt"
+  },
+  {
+    "cik": "945114",
+    "company": "GLOBAL INDUSTRIAL Co",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/945114/0001628280-25-041334.txt"
+  },
+  {
+    "cik": "946581",
+    "company": "TAKE TWO INTERACTIVE SOFTWARE INC",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/946581/0001127602-25-021015.txt"
+  },
+  {
+    "cik": "946770",
+    "company": "DEUTSCHE TELEKOM AG",
+    "form": "4",
+    "date_filed": "20250828",
+    "path": "edgar/data/946770/0001140361-25-033206.txt"
+  }
+]

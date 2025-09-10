@@ -1,0 +1,23 @@
+                                                      TradeValue
+Weinstein Boaz                                      9.389504e+07
+Saba Capital Management, L.P.                       9.389504e+07
+Ares Management Corp                                4.989600e+07
+RESSLER ANTONY P                                    4.989600e+07
+PIONEER MUNICIPAL HIGH INCOME FUND, INC.            3.609371e+07
+PIONEER MUNICIPAL HIGH INCOME ADVANTAGE FUND, INC.  3.080242e+07
+GoldenTree Asset Management LLC                     3.000000e+07
+GoldenVest LLC                                      3.000000e+07
+GoldenTree Opportunistic Credit Fund                3.000000e+07
+Tananbaum Steven A.                                 3.000000e+07
+
+                                TradeValue
+Walmart Inc.                  2.446671e+08
+Walton Family Holdings Trust  2.446671e+08
+Snowflake Inc.                1.714165e+08
+Slootman Frank                1.699565e+08
+CoreWeave, Inc.               1.321764e+08
+Robinhood Markets, Inc.       1.219374e+08
+Malka Meyer                   1.219374e+08
+Magnetar Financial LLC        9.443546e+07
+Magnetar Capital Partners LP  9.443546e+07
+Snyderman David J.            9.443546e+07

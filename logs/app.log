@@ -1,0 +1,49 @@
+2025-09-03 12:52:42,066 [INFO] __main__: ===== TASK 1: Fetch Insider Trade(form 4) filings for last 7 days =====
+2025-09-03 12:52:42,078 [INFO] src.project1.crew: Starting retrieval of Form 4 filings for last 7 days (excluding today)...
+2025-09-03 12:52:42,592 [INFO] src.project1.tools.custom_tool: Processing date: 2025-09-02
+2025-09-03 12:52:46,672 [INFO] src.project1.tools.custom_tool: Saved 1400 filings to output/json\form4_2025-09-02.json
+2025-09-03 12:52:46,673 [INFO] src.project1.tools.custom_tool: Processing date: 2025-09-01
+2025-09-03 12:52:47,056 [INFO] src.project1.tools.custom_tool: No Form 4 filings found for 2025-09-01
+2025-09-03 12:52:47,057 [INFO] src.project1.tools.custom_tool: Processing date: 2025-08-31
+2025-09-03 12:52:47,481 [INFO] src.project1.tools.custom_tool: No Form 4 filings found for 2025-08-31
+2025-09-03 12:52:47,482 [INFO] src.project1.tools.custom_tool: Processing date: 2025-08-30
+2025-09-03 12:52:47,859 [INFO] src.project1.tools.custom_tool: No Form 4 filings found for 2025-08-30
+2025-09-03 12:52:47,860 [INFO] src.project1.tools.custom_tool: Processing date: 2025-08-29
+2025-09-03 12:52:51,475 [INFO] src.project1.tools.custom_tool: Saved 755 filings to output/json\form4_2025-08-29.json
+2025-09-03 12:52:51,476 [INFO] src.project1.tools.custom_tool: Processing date: 2025-08-28
+2025-09-03 12:52:54,761 [INFO] src.project1.tools.custom_tool: Saved 908 filings to output/json\form4_2025-08-28.json
+2025-09-03 12:52:54,762 [INFO] src.project1.tools.custom_tool: Processing date: 2025-08-27
+2025-09-03 12:52:57,944 [INFO] src.project1.tools.custom_tool: Saved 899 filings to output/json\form4_2025-08-27.json
+2025-09-03 12:52:57,947 [INFO] __main__: Task 1 completed.
+2025-09-03 12:52:57,949 [INFO] __main__: ===== TASK 2: Extraction and Enrichment of Data  =====
+2025-09-03 12:52:57,951 [INFO] src.project1.tools.custom_tool: Found 4 JSON files for conversion.
+2025-09-03 12:52:57,951 [INFO] src.project1.tools.custom_tool: ===== Starting CSV conversion and enrichment =====
+2025-09-03 12:52:57,986 [INFO] src.project1.tools.custom_tool: [1/4] Processing form4_2025-08-27.json (899 entries, 161591 bytes)
+2025-09-03 13:11:02,284 [INFO] src.project1.tools.custom_tool: Converted form4_2025-08-27.json -> output/csv\form4_2025-08-27_enriched.csv | Transactions: 1726
+2025-09-03 13:11:02,308 [INFO] src.project1.tools.custom_tool: [2/4] Processing form4_2025-08-28.json (908 entries, 164383 bytes)
+2025-09-03 13:27:47,135 [INFO] src.project1.tools.custom_tool: Converted form4_2025-08-28.json -> output/csv\form4_2025-08-28_enriched.csv | Transactions: 1535
+2025-09-03 13:27:47,163 [INFO] src.project1.tools.custom_tool: [3/4] Processing form4_2025-08-29.json (755 entries, 135703 bytes)
+2025-09-03 13:41:50,295 [INFO] src.project1.tools.custom_tool: Converted form4_2025-08-29.json -> output/csv\form4_2025-08-29_enriched.csv | Transactions: 1378
+2025-09-03 13:41:50,338 [INFO] src.project1.tools.custom_tool: [4/4] Processing form4_2025-09-02.json (1400 entries, 252276 bytes)
+2025-09-03 14:12:06,067 [INFO] src.project1.tools.custom_tool: Converted form4_2025-09-02.json -> output/csv\form4_2025-09-02_enriched.csv | Transactions: 2481
+2025-09-03 14:12:06,068 [INFO] src.project1.tools.custom_tool: ===== CSV Enrichment Completed =====
+2025-09-03 14:12:06,069 [INFO] src.project1.tools.custom_tool: Files processed: 4/4 | Total size: 713953 bytes
+2025-09-03 14:12:06,071 [INFO] __main__: Task 2 completed successfully.
+2025-09-03 14:12:06,072 [INFO] __main__: ===== TASK 3: Analyzing of Data =====
+2025-09-03 14:12:06,073 [INFO] src.project1.tools.custom_tool: Found 4 CSV files for analysis.
+2025-09-03 14:12:06,074 [INFO] src.project1.tools.custom_tool: [1/4] Processing form4_2025-08-27_enriched.csv
+2025-09-03 14:12:06,270 [INFO] src.project1.tools.custom_tool: Analysis saved to output/text\form4_2025-08-27_enriched_analysis.json
+2025-09-03 14:12:06,271 [INFO] src.project1.tools.custom_tool: [2/4] Processing form4_2025-08-28_enriched.csv
+2025-09-03 14:12:06,351 [INFO] src.project1.tools.custom_tool: Analysis saved to output/text\form4_2025-08-28_enriched_analysis.json
+2025-09-03 14:12:06,352 [INFO] src.project1.tools.custom_tool: [3/4] Processing form4_2025-08-29_enriched.csv
+2025-09-03 14:12:06,428 [INFO] src.project1.tools.custom_tool: Analysis saved to output/text\form4_2025-08-29_enriched_analysis.json
+2025-09-03 14:12:06,429 [INFO] src.project1.tools.custom_tool: [4/4] Processing form4_2025-09-02_enriched.csv
+2025-09-03 14:12:06,564 [INFO] src.project1.tools.custom_tool: Analysis saved to output/text\form4_2025-09-02_enriched_analysis.json
+2025-09-03 14:12:06,565 [INFO] __main__: Task 3 completed successfully.
+2025-09-03 14:12:06,566 [INFO] __main__: ===== TASK 3b: Analyse and Designing of Aggregate Week Report  =====
+2025-09-03 14:12:06,782 [INFO] __main__: Task 3b completed successfully. Merged JSON created.
+2025-09-03 14:12:06,783 [INFO] __main__: ===== TASK 4: Generate Graphs =====
+2025-09-03 14:12:09,990 [INFO] __main__: Task 4 completed successfully. Graphs ready for RAG.
+2025-09-03 14:12:09,991 [INFO] __main__: ===== TASK 5: Generate YouTube RAG for Companies =====
+2025-09-03 14:12:13,189 [INFO] __main__: Task 5 completed successfully. YouTube RAG stored in 'output/youtube_rag'.
+2025-09-03 14:12:13,189 [INFO] __main__: ===== TASK 6: HTML FINAL REPORT =====
